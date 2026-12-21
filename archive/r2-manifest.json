@@ -1,0 +1,206 @@
+{
+ "fable2mod.com/forums/unb_lib/designs/modern/img/fable2mod.jpg": {
+  "bytes": 5779,
+  "content_type": "image/jpeg",
+  "sha256": "c8d4e849bf79be71fb80275c15ddf14c47f52d5b746749a5df8feba67b4b4eca",
+  "src": "http://fable2mod.com/forums/unb_lib/designs/modern/img/fable2mod.jpg"
+ },
+ "fable2mod.com/wiki/lib/images/error.png": {
+  "bytes": 637,
+  "content_type": "image/png",
+  "sha256": "5dd6c4d107c8c7c717b485b1d2231f1a022ae76e73885829fd2fde89f0fdd100",
+  "src": "http://fable2mod.com/wiki/lib/images/error.png"
+ },
+ "fable2mod.com/wiki/lib/images/icon-list.png": {
+  "bytes": 584,
+  "content_type": "image/png",
+  "sha256": "d3d685880a68ef5e25bda43ca0f43efab61e296b103a217973d3da424d59ce7f",
+  "src": "http://fable2mod.com/wiki/lib/images/icon-list.png"
+ },
+ "fable2mod.com/wiki/lib/images/info.png": {
+  "bytes": 721,
+  "content_type": "image/png",
+  "sha256": "acbfe0fd0c74aea26ff2addf6b03aae71814b8d0cadc7a64ef2e6c40eb5c9682",
+  "src": "http://fable2mod.com/wiki/lib/images/info.png"
+ },
+ "fable2mod.com/wiki/lib/images/interwiki/user.png": {
+  "bytes": 684,
+  "content_type": "image/png",
+  "sha256": "4b16c485f6584c6cb90a1bef573892fe0a9ea991acc00958d994facc80562f32",
+  "src": "http://fable2mod.com/wiki/lib/images/interwiki/user.png"
+ },
+ "fable2mod.com/wiki/lib/images/license/button/cc-by-nc-sa.png": {
+  "bytes": 396,
+  "content_type": "image/png",
+  "sha256": "d48760dfbcbf8e45aac4b323cf1649f5fc1cb25dedbee2c17c525ee9003a14ec",
+  "src": "http://fable2mod.com/wiki/lib/images/license/button/cc-by-nc-sa.png"
+ },
+ "fable2mod.com/wiki/lib/images/notify.png": {
+  "bytes": 735,
+  "content_type": "image/png",
+  "sha256": "c8e6d28baa6315e56ec47008a17195a3ef82b382944629f6be9ae46e17406c1e",
+  "src": "http://fable2mod.com/wiki/lib/images/notify.png"
+ },
+ "fable2mod.com/wiki/lib/images/ns.png": {
+  "bytes": 799,
+  "content_type": "image/png",
+  "sha256": "b617efc2152b7d5f421cb3f213c300ce562a2a69196c5679b40ba54b621a76ea",
+  "src": "http://fable2mod.com/wiki/lib/images/ns.png"
+ },
+ "fable2mod.com/wiki/lib/images/page.png": {
+  "bytes": 582,
+  "content_type": "image/png",
+  "sha256": "a5039f54bd6aa72703d5b1be421b5efa4c16673a924d8369d619d5a295a9da9f",
+  "src": "http://fable2mod.com/wiki/lib/images/page.png"
+ },
+ "fable2mod.com/wiki/lib/images/success.png": {
+  "bytes": 725,
+  "content_type": "image/png",
+  "sha256": "b840f8b1931ca07a9cd62ccf443b4c04ce2d564884726f983c6f12c32b5ae21d",
+  "src": "http://fable2mod.com/wiki/lib/images/success.png"
+ },
+ "fable2mod.com/wiki/lib/images/throbber.gif": {
+  "bytes": 746,
+  "content_type": "image/gif",
+  "sha256": "034f4d15858dac08efcacb2aa2eceb74cfe87395f1d207088d9f5bdf3c163f1a",
+  "src": "http://fable2mod.com/wiki/lib/images/throbber.gif"
+ },
+ "fable2mod.com/wiki/lib/plugins/acl/pix/group.png": {
+  "bytes": 699,
+  "content_type": "image/png",
+  "sha256": "8769af65bbef5768100327bd323b014028b519808a7c640b01ae7f8ee9660ddd",
+  "src": "http://fable2mod.com/wiki/lib/plugins/acl/pix/group.png"
+ },
+ "fable2mod.com/wiki/lib/plugins/acl/pix/ns.png": {
+  "bytes": 799,
+  "content_type": "image/png",
+  "sha256": "b617efc2152b7d5f421cb3f213c300ce562a2a69196c5679b40ba54b621a76ea",
+  "src": "http://fable2mod.com/wiki/lib/plugins/acl/pix/ns.png"
+ },
+ "fable2mod.com/wiki/lib/plugins/acl/pix/page.png": {
+  "bytes": 582,
+  "content_type": "image/png",
+  "sha256": "a5039f54bd6aa72703d5b1be421b5efa4c16673a924d8369d619d5a295a9da9f",
+  "src": "http://fable2mod.com/wiki/lib/plugins/acl/pix/page.png"
+ },
+ "fable2mod.com/wiki/lib/plugins/acl/pix/user.png": {
+  "bytes": 650,
+  "content_type": "image/png",
+  "sha256": "fbaf2f77d700fa797ad3130a3737140edc54828e3573feb9110d85c2f6b18db5",
+  "src": "http://fable2mod.com/wiki/lib/plugins/acl/pix/user.png"
+ },
+ "fable2mod.com/wiki/lib/plugins/extension/images/disabled.png": {
+  "bytes": 1163,
+  "content_type": "image/png",
+  "sha256": "b5711bc653e9ecf6ef03964b79a2244e3fe4028b82501d6b4e2049dd8b9820c9",
+  "src": "http://fable2mod.com/wiki/lib/plugins/extension/images/disabled.png"
+ },
+ "fable2mod.com/wiki/lib/plugins/extension/images/donate.png": {
+  "bytes": 677,
+  "content_type": "image/png",
+  "sha256": "fe07bac17afb8012db32529d90d38b951d839afcb069d2ab885a22f4aed51ed9",
+  "src": "http://fable2mod.com/wiki/lib/plugins/extension/images/donate.png"
+ },
+ "fable2mod.com/wiki/lib/plugins/extension/images/enabled.png": {
+  "bytes": 1172,
+  "content_type": "image/png",
+  "sha256": "8a9b6547d1f573b90bbbc7d317b573b8d1e944c95eda565d28dd346c00e74428",
+  "src": "http://fable2mod.com/wiki/lib/plugins/extension/images/enabled.png"
+ },
+ "fable2mod.com/wiki/lib/plugins/extension/images/warning.png": {
+  "bytes": 606,
+  "content_type": "image/png",
+  "sha256": "de2462b4f8e4a3d4ef50c795a3b827a900a823275160ffa5f3a9324fbb79d696",
+  "src": "http://fable2mod.com/wiki/lib/plugins/extension/images/warning.png"
+ },
+ "fable2mod.com/wiki/lib/scripts/jquery/jquery-ui-theme/images/ui-bg_glass_95_fef1ec_1x400.png": {
+  "bytes": 0,
+  "content_type": "image/png",
+  "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "src": "http://fable2mod.com/wiki/lib/scripts/jquery/jquery-ui-theme/images/ui-bg_glass_95_fef1ec_1x400.png"
+ },
+ "fable2mod.com/wiki/lib/scripts/jquery/jquery-ui-theme/images/ui-icons_222222_256x240.png": {
+  "bytes": 7025,
+  "content_type": "image/png",
+  "sha256": "2cf7d7e5ac3eb9fb16e1f1ac694848aa8fce69efd0168c494172a4c4470589d9",
+  "src": "http://fable2mod.com/wiki/lib/scripts/jquery/jquery-ui-theme/images/ui-icons_222222_256x240.png"
+ },
+ "fable2mod.com/wiki/lib/scripts/jquery/jquery-ui-theme/images/ui-icons_2e83ff_256x240.png": {
+  "bytes": 4676,
+  "content_type": "image/png",
+  "sha256": "5b31dcefbaca25ceedcc26d21fa1aa78f7f072321fe21816a2cbe3383cfd3e88",
+  "src": "http://fable2mod.com/wiki/lib/scripts/jquery/jquery-ui-theme/images/ui-icons_2e83ff_256x240.png"
+ },
+ "fable2mod.com/wiki/lib/scripts/jquery/jquery-ui-theme/images/ui-icons_454545_256x240.png": {
+  "bytes": 7090,
+  "content_type": "image/png",
+  "sha256": "7518e3aef0b33004be3872c765322846fa6292420032e3fd2109bad2e9d78498",
+  "src": "http://fable2mod.com/wiki/lib/scripts/jquery/jquery-ui-theme/images/ui-icons_454545_256x240.png"
+ },
+ "fable2mod.com/wiki/lib/scripts/jquery/jquery-ui-theme/images/ui-icons_888888_256x240.png": {
+  "bytes": 7111,
+  "content_type": "image/png",
+  "sha256": "a2346a7e5d7938346660902f4dbe51671bf8b09cd5070247874eddae3c7db62b",
+  "src": "http://fable2mod.com/wiki/lib/scripts/jquery/jquery-ui-theme/images/ui-icons_888888_256x240.png"
+ },
+ "fable2mod.com/wiki/lib/scripts/jquery/jquery-ui-theme/images/ui-icons_cd0a0a_256x240.png": {
+  "bytes": 4676,
+  "content_type": "image/png",
+  "sha256": "a9af7395fd674562f2895f47dc022c6325ea5ef4deb796bc4917bd43ee7c94b1",
+  "src": "http://fable2mod.com/wiki/lib/scripts/jquery/jquery-ui-theme/images/ui-icons_cd0a0a_256x240.png"
+ },
+ "fable2mod.com/wiki/lib/tpl/dokuwiki/images/_getfile/4b88a7ba63.png": {
+  "bytes": 7759,
+  "content_type": "image/png",
+  "sha256": "9da217514a2c05b4c14a0d7b5ead8a45ac4e0102c38d40fdcdf701f0e52bf5c3",
+  "src": "http://fable2mod.com/wiki/lib/tpl/dokuwiki/images/pagetools-sprite.png?v=2"
+ },
+ "fable2mod.com/wiki/lib/tpl/dokuwiki/images/apple-touch-icon.png": {
+  "bytes": 6336,
+  "content_type": "image/png",
+  "sha256": "62cb8a5cdadf51f7eaa39cd1146648a7b629f51fe6af71e120d80d8e1539bbf5",
+  "src": "http://fable2mod.com/wiki/lib/tpl/dokuwiki/images/apple-touch-icon.png"
+ },
+ "fable2mod.com/wiki/lib/tpl/dokuwiki/images/button-css.png": {
+  "bytes": 297,
+  "content_type": "image/png",
+  "sha256": "3dab88580be7d6bd425899f4f2aebb9bf21173fab848db0bc343165d114a2a93",
+  "src": "http://fable2mod.com/wiki/lib/tpl/dokuwiki/images/button-css.png"
+ },
+ "fable2mod.com/wiki/lib/tpl/dokuwiki/images/button-donate.gif": {
+  "bytes": 187,
+  "content_type": "image/gif",
+  "sha256": "8a6f95c4c82460f92e6fe8b7dbc4d54136d12de45eab7e9c1cfb150f7a9f17fb",
+  "src": "http://fable2mod.com/wiki/lib/tpl/dokuwiki/images/button-donate.gif"
+ },
+ "fable2mod.com/wiki/lib/tpl/dokuwiki/images/button-dw.png": {
+  "bytes": 398,
+  "content_type": "image/png",
+  "sha256": "a4ab5f1a55ddea74f3f26642b6bf5478042d299d1307337c5922e8c151fdf4d1",
+  "src": "http://fable2mod.com/wiki/lib/tpl/dokuwiki/images/button-dw.png"
+ },
+ "fable2mod.com/wiki/lib/tpl/dokuwiki/images/button-html5.png": {
+  "bytes": 305,
+  "content_type": "image/png",
+  "sha256": "13ea263e149e4e13091e9cc98bce4f63263bff2a1cc38fdd9dba9f9028bd515c",
+  "src": "http://fable2mod.com/wiki/lib/tpl/dokuwiki/images/button-html5.png"
+ },
+ "fable2mod.com/wiki/lib/tpl/dokuwiki/images/button-php.gif": {
+  "bytes": 207,
+  "content_type": "image/gif",
+  "sha256": "1cf9e917c86af53ddc2c66177f3f2d80998d2c5b38394d4decbaec011984e21d",
+  "src": "http://fable2mod.com/wiki/lib/tpl/dokuwiki/images/button-php.gif"
+ },
+ "fable2mod.com/wiki/lib/tpl/dokuwiki/images/logo.png": {
+  "bytes": 3744,
+  "content_type": "image/png",
+  "sha256": "66c65c876b0d85ab19193a84b444df50a2a2655465f2a2a6615a318d8e9eee38",
+  "src": "http://fable2mod.com/wiki/lib/tpl/dokuwiki/images/logo.png"
+ },
+ "fable2mod.com/wiki/lib/tpl/dokuwiki/images/usertools.png": {
+  "bytes": 1428,
+  "content_type": "image/png",
+  "sha256": "65ceb4b50881ea72fe08e611849a50d1afdb9267c6f85d9a01ea98616c264464",
+  "src": "http://fable2mod.com/wiki/lib/tpl/dokuwiki/images/usertools.png"
+ }
+}

@@ -1,0 +1,12 @@
+{
+  "version": 1,
+  "include": [
+    "/wiki/lib/exe/css.php",
+    "/wiki/lib/exe/jquery.php",
+    "/wiki/lib/exe/js.php",
+    "/wiki/lib/tpl/dokuwiki/images/pagetools-sprite.png"
+  ],
+  "exclude": [
+    "/_maps/*"
+  ]
+}
