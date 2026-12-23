@@ -8,7 +8,7 @@
 // isolate. canonKey() MUST match archiver/urls.route_key_path() in the generator.
 
 const GETFILE_MODE = "redirect";   // "redirect" | "proxy"
-const DROP = ["g2_gallerysid", "g2_return", "hilit", "mode", "order", "phpsessid", "private", "s", "sid", "sk", "sort", "st", "start_from", "view"];
+const DROP = ["g2_gallerysid", "g2_return", "hilit", "mode", "order", "phpsessid", "private", "s", "sid", "sk", "sort", "st", "start_from", "unb476sess", "view"];
 
 let _routes = null;   // { "<canonKey>": "/_q/<snapshot>" }
 let _assets = null;   // { "<canonKey>": "https://<r2 public base>/<key>" }

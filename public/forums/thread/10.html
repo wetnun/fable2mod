@@ -1,0 +1,1411 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" xml:lang="en" lang="en">
+<head>
+<title>GDB File Format - Fable2 Mod</title>
+<base href="/forums/" />
+<style type="text/css">/*<![CDATA[*/
+@import url(/forums/unb_lib/abbc.css.php);
+/*]]>*/</style>
+<link rel="stylesheet" href="/forums/unb_lib/designs/modern/css/common.css.php" type="text/css" />
+<link rel="shortcut icon" href="/forums/unb_lib/designs/modern/img/favicon.ico" type="image/x-icon" />
+<link rel="alternate" type="application/rss+xml" href="/forums/forum.php?forum=9&amp;req=rss&amp;type=1" title="All threads of this forum RSS feed" />
+<link rel="up" href="/forums/forum/9" />
+<link rel="top" href="/forums/forum" title="Overview" />
+</head>
+<body>
+
+<script type="text/javascript">//<![CDATA[
+var STRING_DELETE='Sure delete?';
+var DESIGN_URL = "forum;setdesign=___";
+var TIMEZONE = "-420";
+var NOCOOKIES = false;
+//]]></script>
+<script type="text/javascript" src="/forums/unb_lib/common.js"></script>
+
+
+	
+	<div class="head_logo">
+	<a href="/forums/forum"><img src="https://pub-55b43e9b8d624769bc634e7f87252764.r2.dev/fable2mod.com/forums/unb_lib/designs/modern/img/logo_unb_dark.png" width="343" height="36" alt="Fable2 Mod" /></a>
+	</div>
+
+	
+	
+	
+			<ul class="head_navigation">
+					<li class="active">
+				<a href="/forums/forum">
+				<span class="backimage" style="background: url(https://pub-55b43e9b8d624769bc634e7f87252764.r2.dev/fable2mod.com/forums/unb_lib/designs/modern/img/nav_overview.png) no-repeat; padding-left: 20px;">				<b>Forum</b>				</span>				</a>
+			</li>
+					<li>
+				<a href="/forums/search">
+				<span class="backimage" style="background: url(https://pub-55b43e9b8d624769bc634e7f87252764.r2.dev/fable2mod.com/forums/unb_lib/designs/modern/img/nav_search.png) no-repeat; padding-left: 20px;">				Search				</span>				</a>
+			</li>
+					<li>
+				<a href="/forums/users">
+				<span class="backimage" style="background: url(https://pub-55b43e9b8d624769bc634e7f87252764.r2.dev/fable2mod.com/forums/unb_lib/designs/modern/img/nav_users.png) no-repeat; padding-left: 20px;">				Members				</span>				</a>
+			</li>
+					<li>
+				<a href="/wiki/">
+				<span class="backimage" style="background: url(https://pub-55b43e9b8d624769bc634e7f87252764.r2.dev/fable2mod.com/forums/unb_lib/designs/modern/img/brain.png) no-repeat; padding-left: 20px;">				Wiki				</span>				</a>
+			</li>
+				</ul>
+		
+	
+
+
+
+<script type="text/javascript" src="/forums/unb_lib/designs/modern/js/posteditor.js"></script>
+<script type="text/javascript" src="/forums/unb_lib/designs/modern/js/unicodetable.js"></script>
+
+	
+	<div class="path">Forum: <b><a href="/forums/forum/9">Archive</a></b> <a href="/forums/forum.php?forum=9&amp;req=rss&amp;type=1"><img src="https://pub-55b43e9b8d624769bc634e7f87252764.r2.dev/fable2mod.com/forums/unb_lib/designs/modern/img/rss.png" width="20" height="12" alt="RSS" style="margin-bottom: -1px;" title="RSS 2.0 newsfeed of this forum" /></a><div class="thread"><span class="subject"><a href="/forums/thread/10">GDB File Format</a></span></div></div>
+	
+<h1>Announcement</h1>
+
+
+<div class="all_announcements_container">
+
+
+	<div class="announcement_container important first">
+	
+
+
+
+<div class="announcement_content important first last">
+	<div class="announcement_icon">
+		<img src="https://pub-55b43e9b8d624769bc634e7f87252764.r2.dev/fable2mod.com/forums/unb_lib/designs/modern/img/warning.png" width="19" height="20" alt="" />
+	</div>
+
+	<div class="announcement_actions">
+									</div>
+
+	<div class="announcement_data">
+		2008-11-05, 14:54 by <a href="/forums/user/6">Keshire</a>			</div>
+
+	
+	<div class="announcement_body">
+		<span class="abbc">
+<b>Rules for posting on this site.</b><br />
+Follow them or have your posting rights removed or be banned.<br />
+<br />
+[cut=Full List Of Rules]<b>*</b>&nbsp; If a topic makes no sense to you, do not ask broad questions about it.&nbsp; We have a lot of developer posts that will make no sense to someone who doesn't know how to program or has not taken the time to explore the game files.<br />
+<br />
+<br />
+<b>*</b>&nbsp; All modifications we release for the xbox will require a modified xbox.&nbsp; Ask for instruction and then tell us you don't have one will result in banning/deletion of all posts for failure to read instructions.&nbsp; <b>THERE WILL BE NO SAVES ON THIS SITE SO DO NOT REQUEST THEM</b>.<br />
+<br />
+<br />
+<b>*</b>&nbsp; We do not endorse pirating.&nbsp; Suggesting or asking for such will get you banned.&nbsp; If you like a game <b>BUY IT</b>.&nbsp; People worked hard to make something to entertain you, it's the least you can do.&nbsp; If you are caught without one of these you will be banned.<br />
+<br />
+<br />
+<b>*</b>&nbsp; Posting of original game files is strictly prohibited.&nbsp; If you have code to share post just the code you have made.&nbsp; Only attach files if you have created an application or something similar that requires the attachment.&nbsp; If you made many changes to a file but did not change ALL of it then post a PPF or something similar to avoid posting any original code at all.&nbsp; Do <b>not</b> link to original files either.&nbsp; Either way it's just the same as posting them here.<br />
+<br />
+<br />
+<b>*</b>&nbsp; Harassing admins/moderators through PM/Email because of your own inability to work things out with other people in the forums will result in loss of PM an removal of ability to post.<br />
+<br />
+<br />
+<b>*</b>&nbsp; Harassing admins/moderators through PM/Email because of your own inability to read posts and stickies in the forums with any compitence will result in loss of PM an removal of ability to post.<br />
+<br />
+<br />
+<b>*</b>&nbsp; Harassing or just flooding a topic/person because you are too lazy to use search will get your posting rights removed.&nbsp; Search exists for a reason and we won't deal with people that constantly ask for things that are easy to find with search.<br />
+<br />
+<br />
+<b>*</b>&nbsp; Public bashing of other members will get your posts removed.&nbsp; If it is done repeatedly you will get your account banned.<br />
+<br />
+<br />
+<b>*</b>&nbsp; Posting a reply to merely say you don't know or you also want to know something is a waste of space and all of our collective time (assuming you weren't asked directly, but if you were it probably should have been done in PM).&nbsp; Repeated offenders will get their posting rights removed.<br />
+<br />
+<b>*</b>&nbsp; Do not cross post questions/requests in forums.&nbsp; Pick the appropriate forum and post it there.&nbsp; People read in all of the forums and don't need to see the extra spam.<br />
+<br />
+<br />
+<b>*</b>&nbsp; Everything on this site is provided AS IS.&nbsp; If you use a tool that someone wrote here and it crashes your computer, we don't care.&nbsp; The programmer should be informed with as much information as you can provide in order to prevent that from happening again though.<br />
+<br />
+<b>*</b>&nbsp; Being an open forum, try to contribute to it.&nbsp; As in by helping crack file formats or developing new tools or game modifications.&nbsp; Leeches are never appreciated.&nbsp; Especially when they are ungrateful for the work that other people put into doing something for them.&nbsp; Being ungrateful is a very quick path to being banned.<br />
+<br />
+<br />
+<b>*</b>&nbsp; Lack of acting like a mature person or inability to type in proper english or something close to it will not be tolerated (i.e. l33t,ALL CAPS, or IM shorthand).<br />
+<br />
+<br />
+Basically, this is a technically based Fable modding site.&nbsp; This is <b>NOT</b> a playground. [/cut]<br />
+<br />
+If you have a problem with these rules, don't come here.<br />
+<br />
+Failure to not read the stickies on forums (like this one) is not an excuse.&nbsp; Failure to read this post is also not an excuse.
+</span>	</div>
+</div><!-- announcement_content -->
+
+
+
+
+	</div><!-- announcement_container -->
+			<table cellspacing="0" cellpadding="0" border="0" style="table-layout: fixed; empty-cells: show; width: 100%; margin-top: -4px; margin-bottom: 4px;">
+<tr style="height: 6px;">
+	<td style="width: 8px; background: url(https://pub-55b43e9b8d624769bc634e7f87252764.r2.dev/fable2mod.com/forums/unb_lib/designs/modern/img/shadow_ul.png) no-repeat;"></td>
+	<td style="background: url(https://pub-55b43e9b8d624769bc634e7f87252764.r2.dev/fable2mod.com/forums/unb_lib/designs/modern/img/shadow_u.png) repeat-x;"></td>
+	<td style="width: 8px; background: url(https://pub-55b43e9b8d624769bc634e7f87252764.r2.dev/fable2mod.com/forums/unb_lib/designs/modern/img/shadow_ur.png) no-repeat;"></td>
+</tr>
+</table>
+
+</div><!-- all_announcements_container -->
+
+
+
+	<a id="postlisttop"></a>
+	
+	
+	<div class="all_posts_container">
+			
+		<script type="text/javascript" src="/forums/unb_lib/designs/modern/js/post.js"></script>
+
+
+
+
+<div class="post_container oddcount first " id="p46">
+
+<input type="hidden" id="post_id_1" value="46" />
+
+
+<div class="post_header">
+
+<div class="post_headinfo">
+<span class="post_actions">
+</span>
+
+<span class="post_username" onclick="setImageId('post_1_moreimg', toggleVisId('post_1_more') == 1, 'unb_lib/designs/modern/img/arrow_down.png', 'unb_lib/designs/modern/img/arrow_right.png')">
+	<img id="post_1_moreimg" src="https://pub-55b43e9b8d624769bc634e7f87252764.r2.dev/fable2mod.com/forums/unb_lib/designs/modern/img/arrow_down.png" alt="" />
+	LittleCodingFox</span>
+<span class="post_userinfo"> <img src="https://pub-55b43e9b8d624769bc634e7f87252764.r2.dev/fable2mod.com/forums/unb_lib/designs/modern/img/starter.png" width="10" height="10" alt="" title="Thread starter" /> </span>
+<span class="post_date">2008-11-16, 04:07</span>
+<span class="post_num"><a href="/forums/post/46">#1</a></span>
+</div><!-- post_headinfo -->
+</div><!-- post_header -->
+
+<div id="post_1_more" class="post_moreinfo">
+Member since Nov 2008 · <a href="/forums/search;nodef=1;Query=9;ResultView=2;InUser=1;Sort=2">34</a> posts<br />
+<small>Group memberships:</small> Members<br />
+<div class="post_moreactions">
+<a href="/forums/user/9"><img src="https://pub-55b43e9b8d624769bc634e7f87252764.r2.dev/fable2mod.com/forums/unb_lib/designs/modern/img/vcard.png" alt="" /> Show profile</a>
+ · <a href="/forums/post/46"><img src="https://pub-55b43e9b8d624769bc634e7f87252764.r2.dev/fable2mod.com/forums/unb_lib/designs/modern/img/goto_post.png" alt="" /> Link to this post</a>
+</div><!-- post_moreactions -->
+
+</div><!-- post_moreinfo -->
+<script type="text/javascript">
+//toggleMoreInfo(1, 0);
+setImageId('post_1_moreimg', toggleVisId('post_1_more', 0) == 1, 'unb_lib/designs/modern/img/arrow_down.png', 'unb_lib/designs/modern/img/arrow_right.png')
+</script>
+
+
+
+
+<div class="post_content">
+<div class="post_subject">
+	<small>Subject:</small> <b>GDB File Format</b><br />
+</div><!-- post_subject -->
+
+<div class="post_body">
+<span class="abbc">
+<i><span style="color:darkviolet">Keshire</span><span style="color:crimson"> - Attached structures<br />
+credit goes to Hunter for figuring out most of the format. <br />
+I just cleaned it up and figured out some unknowns.</span></i>
+</span></div><!-- post_body -->
+
+
+<div class="post_attach">
+	<div class="post_attach_head">
+		The author has attached one file to this post:
+	</div>
+	<div class="post_attach_file">
+		<img src="https://pub-55b43e9b8d624769bc634e7f87252764.r2.dev/fable2mod.com/forums/unb_lib/designs/modern/img/attach.png" alt="" />
+		<a href="https://pub-55b43e9b8d624769bc634e7f87252764.r2.dev/fable2mod.com/forums/_getfile/5df12485a9-F2GDB.HSL" title="Open file">F2GDB.HSL</a> | <a href="https://pub-55b43e9b8d624769bc634e7f87252764.r2.dev/fable2mod.com/forums/_getfile/5170f3af11-F2GDB.HSL" title="Save file locally">Save</a> &nbsp; <small>10 kBytes, downloaded 313 times</small><br />
+	</div>
+</div><!-- post_attach -->
+
+
+
+<div class="post_notes">
+<img src="https://pub-55b43e9b8d624769bc634e7f87252764.r2.dev/fable2mod.com/forums/unb_lib/designs/modern/img/write.png" width="17" height="12" alt="" style="position:relative; top:1px;" />
+This post was edited on 2010-07-27, 07:29 by <a href="/forums/user/6">Keshire</a>.<br />
+</div><!-- post_notes -->
+
+<div style="clear: both;"></div>
+</div><!-- post_content -->
+</div><!-- post_container -->
+<table cellspacing="0" cellpadding="0" border="0" style="table-layout: fixed; empty-cells: show; width: 100%; margin-top: -4px; margin-bottom: 4px;">
+<tr style="height: 6px;">
+	<td style="width: 8px; background: url(https://pub-55b43e9b8d624769bc634e7f87252764.r2.dev/fable2mod.com/forums/unb_lib/designs/modern/img/shadow_ul.png) no-repeat;"></td>
+	<td style="background: url(https://pub-55b43e9b8d624769bc634e7f87252764.r2.dev/fable2mod.com/forums/unb_lib/designs/modern/img/shadow_u.png) repeat-x;"></td>
+	<td style="width: 8px; background: url(https://pub-55b43e9b8d624769bc634e7f87252764.r2.dev/fable2mod.com/forums/unb_lib/designs/modern/img/shadow_ur.png) no-repeat;"></td>
+</tr>
+</table>
+
+
+
+
+<div id="reply_1_cont"></div>
+<script type="text/javascript">toggleReplyCont(1, 0);</script>
+			
+		
+
+
+
+<div class="post_container   " id="p252">
+
+<input type="hidden" id="post_id_2" value="252" />
+
+
+<div class="post_header">
+<span class="post_avatar" style=""><img src="https://pub-55b43e9b8d624769bc634e7f87252764.r2.dev/fable2mod.com/forums/unb_lib/upload/avatar_6.gif"  width="64" height="64" alt="Avatar" /></span>
+
+<div class="post_headinfo">
+<span class="post_actions">
+</span>
+
+<span class="post_username" onclick="setImageId('post_2_moreimg', toggleVisId('post_2_more') == 1, 'unb_lib/designs/modern/img/arrow_down.png', 'unb_lib/designs/modern/img/arrow_right.png')">
+	<img id="post_2_moreimg" src="https://pub-55b43e9b8d624769bc634e7f87252764.r2.dev/fable2mod.com/forums/unb_lib/designs/modern/img/arrow_down.png" alt="" />
+	Keshire</span>
+<span class="post_userinfo"> Administrator</span>
+<span class="post_date">2010-07-26, 08:11</span>
+<span class="post_num"><a href="/forums/post/252">#2</a></span>
+</div><!-- post_headinfo -->
+</div><!-- post_header -->
+
+<div id="post_2_more" class="post_moreinfo">
+Member since Nov 2008 · <a href="/forums/search;nodef=1;Query=6;ResultView=2;InUser=1;Sort=2">29</a> posts<br />
+<small>Group memberships:</small> Administrators, Members<br />
+<div class="post_moreactions">
+<a href="/forums/user/6"><img src="https://pub-55b43e9b8d624769bc634e7f87252764.r2.dev/fable2mod.com/forums/unb_lib/designs/modern/img/vcard.png" alt="" /> Show profile</a>
+ · <a href="/forums/post/252"><img src="https://pub-55b43e9b8d624769bc634e7f87252764.r2.dev/fable2mod.com/forums/unb_lib/designs/modern/img/goto_post.png" alt="" /> Link to this post</a>
+</div><!-- post_moreactions -->
+
+</div><!-- post_moreinfo -->
+<script type="text/javascript">
+//toggleMoreInfo(2, 0);
+setImageId('post_2_moreimg', toggleVisId('post_2_more', 0) == 1, 'unb_lib/designs/modern/img/arrow_down.png', 'unb_lib/designs/modern/img/arrow_right.png')
+</script>
+
+
+
+
+<div class="post_content">
+
+<div class="post_body">
+<span class="abbc">
+Attached Global Strings.
+</span></div><!-- post_body -->
+
+<div class="post_signature">
+
+<i><b>Apathy Cannot Inspire.<br />
+Ambivalence cannot lead.<br />
+Loved me. Feared me.<br />
+Changed me. Killed me.<br />
+Anything would be something.<br />
+But nothing is worst of all.</b></i>
+</div><!-- post_signature -->
+
+<div class="post_attach">
+	<div class="post_attach_head">
+		The author has attached one file to this post:
+	</div>
+	<div class="post_attach_file">
+		<img src="https://pub-55b43e9b8d624769bc634e7f87252764.r2.dev/fable2mod.com/forums/unb_lib/designs/modern/img/attach.png" alt="" />
+		<a href="https://pub-55b43e9b8d624769bc634e7f87252764.r2.dev/fable2mod.com/forums/_getfile/d5ac5206b5-Strings.csv" title="Open file">Strings.csv</a> | <a href="https://pub-55b43e9b8d624769bc634e7f87252764.r2.dev/fable2mod.com/forums/_getfile/1e118e1f32-Strings.csv" title="Save file locally">Save</a> &nbsp; <small>746.7 kBytes, downloaded 335 times</small><br />
+	</div>
+</div><!-- post_attach -->
+
+
+
+<div class="post_notes">
+<img src="https://pub-55b43e9b8d624769bc634e7f87252764.r2.dev/fable2mod.com/forums/unb_lib/designs/modern/img/write.png" width="17" height="12" alt="" style="position:relative; top:1px;" />
+This post was edited <b>2</b> times, last on 2010-07-27, 07:29 by <a href="/forums/user/6">Keshire</a>.<br />
+</div><!-- post_notes -->
+
+<div style="clear: both;"></div>
+</div><!-- post_content -->
+</div><!-- post_container -->
+<table cellspacing="0" cellpadding="0" border="0" style="table-layout: fixed; empty-cells: show; width: 100%; margin-top: -4px; margin-bottom: 4px;">
+<tr style="height: 6px;">
+	<td style="width: 8px; background: url(https://pub-55b43e9b8d624769bc634e7f87252764.r2.dev/fable2mod.com/forums/unb_lib/designs/modern/img/shadow_ul.png) no-repeat;"></td>
+	<td style="background: url(https://pub-55b43e9b8d624769bc634e7f87252764.r2.dev/fable2mod.com/forums/unb_lib/designs/modern/img/shadow_u.png) repeat-x;"></td>
+	<td style="width: 8px; background: url(https://pub-55b43e9b8d624769bc634e7f87252764.r2.dev/fable2mod.com/forums/unb_lib/designs/modern/img/shadow_ur.png) no-repeat;"></td>
+</tr>
+</table>
+
+
+
+
+<div id="reply_2_cont"></div>
+<script type="text/javascript">toggleReplyCont(2, 0);</script>
+			
+		
+
+
+
+<div class="post_container oddcount  " id="p253">
+
+<input type="hidden" id="post_id_3" value="253" />
+
+
+<div class="post_header">
+<span class="post_avatar" style=""><img src="https://pub-55b43e9b8d624769bc634e7f87252764.r2.dev/fable2mod.com/forums/unb_lib/upload/avatar_6.gif"  width="64" height="64" alt="Avatar" /></span>
+
+<div class="post_headinfo">
+<span class="post_actions">
+</span>
+
+<span class="post_username" onclick="setImageId('post_3_moreimg', toggleVisId('post_3_more') == 1, 'unb_lib/designs/modern/img/arrow_down.png', 'unb_lib/designs/modern/img/arrow_right.png')">
+	<img id="post_3_moreimg" src="https://pub-55b43e9b8d624769bc634e7f87252764.r2.dev/fable2mod.com/forums/unb_lib/designs/modern/img/arrow_down.png" alt="" />
+	Keshire</span>
+<span class="post_userinfo"> Administrator</span>
+<span class="post_date">2010-07-26, 11:45</span>
+<span class="post_num"><a href="/forums/post/253">#3</a></span>
+</div><!-- post_headinfo -->
+</div><!-- post_header -->
+
+<div id="post_3_more" class="post_moreinfo">
+Member since Nov 2008 · <a href="/forums/search;nodef=1;Query=6;ResultView=2;InUser=1;Sort=2">29</a> posts<br />
+<small>Group memberships:</small> Administrators, Members<br />
+<div class="post_moreactions">
+<a href="/forums/user/6"><img src="https://pub-55b43e9b8d624769bc634e7f87252764.r2.dev/fable2mod.com/forums/unb_lib/designs/modern/img/vcard.png" alt="" /> Show profile</a>
+ · <a href="/forums/post/253"><img src="https://pub-55b43e9b8d624769bc634e7f87252764.r2.dev/fable2mod.com/forums/unb_lib/designs/modern/img/goto_post.png" alt="" /> Link to this post</a>
+</div><!-- post_moreactions -->
+
+</div><!-- post_moreinfo -->
+<script type="text/javascript">
+//toggleMoreInfo(3, 0);
+setImageId('post_3_moreimg', toggleVisId('post_3_more', 0) == 1, 'unb_lib/designs/modern/img/arrow_down.png', 'unb_lib/designs/modern/img/arrow_right.png')
+</script>
+
+
+
+
+<div class="post_content">
+
+<div class="post_body">
+<span class="abbc">
+Attached a custom output of template data that are Hashes.
+</span></div><!-- post_body -->
+
+<div class="post_signature">
+
+<i><b>Apathy Cannot Inspire.<br />
+Ambivalence cannot lead.<br />
+Loved me. Feared me.<br />
+Changed me. Killed me.<br />
+Anything would be something.<br />
+But nothing is worst of all.</b></i>
+</div><!-- post_signature -->
+
+<div class="post_attach">
+	<div class="post_attach_head">
+		The author has attached one file to this post:
+	</div>
+	<div class="post_attach_file">
+		<img src="https://pub-55b43e9b8d624769bc634e7f87252764.r2.dev/fable2mod.com/forums/unb_lib/designs/modern/img/attach.png" alt="" />
+		<a href="/forums/forum.php?download=253&amp;inline=1&amp;key=F5A495E3&amp;req=thread" title="Open file">Test.txt</a> | <a href="/forums/forum.php?download=253&amp;key=F5A495E3&amp;req=thread" title="Save file locally">Save</a> &nbsp; <small>4.9 MBytes, downloaded 386 times</small><br />
+	</div>
+</div><!-- post_attach -->
+
+
+
+<div class="post_notes">
+<img src="https://pub-55b43e9b8d624769bc634e7f87252764.r2.dev/fable2mod.com/forums/unb_lib/designs/modern/img/write.png" width="17" height="12" alt="" style="position:relative; top:1px;" />
+This post was edited <b>2</b> times, last on 2010-07-27, 07:30 by <a href="/forums/user/6">Keshire</a>.<br />
+</div><!-- post_notes -->
+
+<div style="clear: both;"></div>
+</div><!-- post_content -->
+</div><!-- post_container -->
+<table cellspacing="0" cellpadding="0" border="0" style="table-layout: fixed; empty-cells: show; width: 100%; margin-top: -4px; margin-bottom: 4px;">
+<tr style="height: 6px;">
+	<td style="width: 8px; background: url(https://pub-55b43e9b8d624769bc634e7f87252764.r2.dev/fable2mod.com/forums/unb_lib/designs/modern/img/shadow_ul.png) no-repeat;"></td>
+	<td style="background: url(https://pub-55b43e9b8d624769bc634e7f87252764.r2.dev/fable2mod.com/forums/unb_lib/designs/modern/img/shadow_u.png) repeat-x;"></td>
+	<td style="width: 8px; background: url(https://pub-55b43e9b8d624769bc634e7f87252764.r2.dev/fable2mod.com/forums/unb_lib/designs/modern/img/shadow_ur.png) no-repeat;"></td>
+</tr>
+</table>
+
+
+
+
+<div id="reply_3_cont"></div>
+<script type="text/javascript">toggleReplyCont(3, 0);</script>
+			
+		
+
+
+
+<div class="post_container   " id="p254">
+
+<input type="hidden" id="post_id_4" value="254" />
+
+
+<div class="post_header">
+<span class="post_avatar" style=""><img src="https://pub-55b43e9b8d624769bc634e7f87252764.r2.dev/fable2mod.com/forums/unb_lib/upload/avatar_6.gif"  width="64" height="64" alt="Avatar" /></span>
+
+<div class="post_headinfo">
+<span class="post_actions">
+</span>
+
+<span class="post_username" onclick="setImageId('post_4_moreimg', toggleVisId('post_4_more') == 1, 'unb_lib/designs/modern/img/arrow_down.png', 'unb_lib/designs/modern/img/arrow_right.png')">
+	<img id="post_4_moreimg" src="https://pub-55b43e9b8d624769bc634e7f87252764.r2.dev/fable2mod.com/forums/unb_lib/designs/modern/img/arrow_down.png" alt="" />
+	Keshire</span>
+<span class="post_userinfo"> Administrator</span>
+<span class="post_date">2010-07-26, 17:20</span>
+<span class="post_num"><a href="/forums/post/254">#4</a></span>
+</div><!-- post_headinfo -->
+</div><!-- post_header -->
+
+<div id="post_4_more" class="post_moreinfo">
+Member since Nov 2008 · <a href="/forums/search;nodef=1;Query=6;ResultView=2;InUser=1;Sort=2">29</a> posts<br />
+<small>Group memberships:</small> Administrators, Members<br />
+<div class="post_moreactions">
+<a href="/forums/user/6"><img src="https://pub-55b43e9b8d624769bc634e7f87252764.r2.dev/fable2mod.com/forums/unb_lib/designs/modern/img/vcard.png" alt="" /> Show profile</a>
+ · <a href="/forums/post/254"><img src="https://pub-55b43e9b8d624769bc634e7f87252764.r2.dev/fable2mod.com/forums/unb_lib/designs/modern/img/goto_post.png" alt="" /> Link to this post</a>
+</div><!-- post_moreactions -->
+
+</div><!-- post_moreinfo -->
+<script type="text/javascript">
+//toggleMoreInfo(4, 0);
+setImageId('post_4_moreimg', toggleVisId('post_4_more', 0) == 1, 'unb_lib/designs/modern/img/arrow_down.png', 'unb_lib/designs/modern/img/arrow_right.png')
+</script>
+
+
+
+
+<div class="post_content">
+
+<div class="post_body">
+<span class="abbc">
+What I though was a control byte.<br />
+<blockquote class="quote"><div class="quote_inner"><b>0001C654</b>&nbsp; &nbsp; #N/A<br />
+CE48A9FC&nbsp; &nbsp; #N/A<br />
+065E1220&nbsp; &nbsp; INV_ITEM_WEAPON_CLEAVER_MASTERBASE_NAME <br />
+5A9517B2&nbsp; &nbsp; INV_ITEM_WEAPON_CLEAVER_MASTERBASE_DESC <br />
+</div></blockquote><br />
+Was actually a pointer to this Template.<br />
+<br />
+<blockquote class="quote"><div class="quote_inner"><b>0001C654 </b>struct GDB_B&nbsp; &nbsp; {...}&nbsp; &nbsp; <br />
+&nbsp;0001C654 ubyte SectionCHeader0&nbsp; &nbsp;&nbsp; 0&nbsp; &nbsp;&nbsp; 00<br />
+&nbsp;0001C655 ubyte SectionCHeader1&nbsp; &nbsp;&nbsp; 0&nbsp; &nbsp;&nbsp; 00<br />
+&nbsp;0001C656 ubyte SectionCHeader2&nbsp; &nbsp;&nbsp; 3&nbsp; &nbsp;&nbsp; 03<br />
+&nbsp;0001C657 ubyte SectionCHeader3&nbsp; &nbsp;&nbsp; 1&nbsp; &nbsp;&nbsp; 01<br />
+&nbsp;0001C658 F2Enum SectionC[(SectionCHeader2+(SectionCHeader1*256))]&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; <br />
+&nbsp; 0001C658 F2Enum SectionC[0]&nbsp; &nbsp; &nbsp; parent (1600329685)&nbsp; &nbsp; &nbsp; D517635F<br />
+&nbsp; 0001C65C F2Enum SectionC[1]&nbsp; &nbsp; &nbsp; <b>NameTag </b>(2505418492)&nbsp; &nbsp; &nbsp; FCA65595<br />
+&nbsp; 0001C660 F2Enum SectionC[2]&nbsp; &nbsp; &nbsp; <b>DescriptionTag </b>(3626217771)&nbsp; &nbsp; &nbsp; 2BB123D8<br />
+&nbsp;0001C664 SectionCArray SectionC[(SectionCHeader2+(SectionCHeader1*256))]&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; <br />
+&nbsp; 0001C664 SectionCArray SectionC[0]&nbsp; &nbsp; &nbsp; {...}&nbsp; &nbsp; &nbsp; <br />
+&nbsp; 0001C668 SectionCArray SectionC[1]&nbsp; &nbsp; &nbsp; {...}&nbsp; &nbsp; &nbsp; <br />
+&nbsp; 0001C66C SectionCArray SectionC[2]&nbsp; &nbsp; &nbsp; {...}&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; <br />
+</div></blockquote>
+</span></div><!-- post_body -->
+
+<div class="post_signature">
+
+<i><b>Apathy Cannot Inspire.<br />
+Ambivalence cannot lead.<br />
+Loved me. Feared me.<br />
+Changed me. Killed me.<br />
+Anything would be something.<br />
+But nothing is worst of all.</b></i>
+</div><!-- post_signature -->
+
+
+
+
+
+<div style="clear: both;"></div>
+</div><!-- post_content -->
+</div><!-- post_container -->
+<table cellspacing="0" cellpadding="0" border="0" style="table-layout: fixed; empty-cells: show; width: 100%; margin-top: -4px; margin-bottom: 4px;">
+<tr style="height: 6px;">
+	<td style="width: 8px; background: url(https://pub-55b43e9b8d624769bc634e7f87252764.r2.dev/fable2mod.com/forums/unb_lib/designs/modern/img/shadow_ul.png) no-repeat;"></td>
+	<td style="background: url(https://pub-55b43e9b8d624769bc634e7f87252764.r2.dev/fable2mod.com/forums/unb_lib/designs/modern/img/shadow_u.png) repeat-x;"></td>
+	<td style="width: 8px; background: url(https://pub-55b43e9b8d624769bc634e7f87252764.r2.dev/fable2mod.com/forums/unb_lib/designs/modern/img/shadow_ur.png) no-repeat;"></td>
+</tr>
+</table>
+
+
+
+
+<div id="reply_4_cont"></div>
+<script type="text/javascript">toggleReplyCont(4, 0);</script>
+			
+		
+
+
+
+<div class="post_container oddcount  " id="p255">
+
+<input type="hidden" id="post_id_5" value="255" />
+
+
+<div class="post_header">
+<span class="post_avatar" style=""><img src="https://pub-55b43e9b8d624769bc634e7f87252764.r2.dev/fable2mod.com/forums/unb_lib/upload/avatar_6.gif"  width="64" height="64" alt="Avatar" /></span>
+
+<div class="post_headinfo">
+<span class="post_actions">
+</span>
+
+<span class="post_username" onclick="setImageId('post_5_moreimg', toggleVisId('post_5_more') == 1, 'unb_lib/designs/modern/img/arrow_down.png', 'unb_lib/designs/modern/img/arrow_right.png')">
+	<img id="post_5_moreimg" src="https://pub-55b43e9b8d624769bc634e7f87252764.r2.dev/fable2mod.com/forums/unb_lib/designs/modern/img/arrow_down.png" alt="" />
+	Keshire</span>
+<span class="post_userinfo"> Administrator</span>
+<span class="post_date">2010-07-27, 07:24</span>
+<span class="post_num"><a href="/forums/post/255">#5</a></span>
+</div><!-- post_headinfo -->
+</div><!-- post_header -->
+
+<div id="post_5_more" class="post_moreinfo">
+Member since Nov 2008 · <a href="/forums/search;nodef=1;Query=6;ResultView=2;InUser=1;Sort=2">29</a> posts<br />
+<small>Group memberships:</small> Administrators, Members<br />
+<div class="post_moreactions">
+<a href="/forums/user/6"><img src="https://pub-55b43e9b8d624769bc634e7f87252764.r2.dev/fable2mod.com/forums/unb_lib/designs/modern/img/vcard.png" alt="" /> Show profile</a>
+ · <a href="/forums/post/255"><img src="https://pub-55b43e9b8d624769bc634e7f87252764.r2.dev/fable2mod.com/forums/unb_lib/designs/modern/img/goto_post.png" alt="" /> Link to this post</a>
+</div><!-- post_moreactions -->
+
+</div><!-- post_moreinfo -->
+<script type="text/javascript">
+//toggleMoreInfo(5, 0);
+setImageId('post_5_moreimg', toggleVisId('post_5_more', 0) == 1, 'unb_lib/designs/modern/img/arrow_down.png', 'unb_lib/designs/modern/img/arrow_right.png')
+</script>
+
+
+
+
+<div class="post_content">
+
+<div class="post_body">
+<span class="abbc">
+<blockquote class="quote"><div class="quote_inner">00000000 struct Default_B&nbsp; &nbsp; {...}&nbsp; &nbsp; <br />
+&nbsp;00000000 char GDB_Tag[4]&nbsp; &nbsp;&nbsp; GDB&nbsp; &nbsp;&nbsp; <br />
+&nbsp;00000004 DWORD TDCount&nbsp; &nbsp;&nbsp; 410&nbsp; &nbsp;&nbsp; 9A010000<br />
+&nbsp;00000008 DWORD TDSize&nbsp; &nbsp;&nbsp; 7456&nbsp; &nbsp;&nbsp; 201D0000<br />
+&nbsp;00000012 DWORD TSize&nbsp; &nbsp;&nbsp; 3080&nbsp; &nbsp;&nbsp; 080C0000<br />
+&nbsp;00000016 DWORD unkCount&nbsp; &nbsp;&nbsp; 49&nbsp; &nbsp;&nbsp; 31000000<br />
+&nbsp;00000020 DWORD NULL&nbsp; &nbsp;&nbsp; 0&nbsp; &nbsp;&nbsp; 00000000<br />
+&nbsp;00000024 TData TemplateData[TDCount]&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; <br />
+&nbsp;00007480 Template Templates[68]&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; <br />
+&nbsp;00010560 F2Enum Hashes[TDCount]&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; <br />
+&nbsp;00012200 WORD Unknown[TDCount]&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; <br />
+&nbsp;00013020 UnknownHashStruct Hashes[unkCount]&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; <br />
+&nbsp;00013412 HashBlock Strings&nbsp; &nbsp;&nbsp; {...}&nbsp; &nbsp;&nbsp; <br />
+</div></blockquote><br />
+I feel like I should be humping this to show my dominance...<br />
+<br />
+The only thing I don't have is the Template count. It looks like it may be a variable array or something. It can be generated from the offsets in the TData though.<br />
+<br />
+Attached the structures into the first post.<br />
+<br />
+Some quick notes for myself and others:<br />
+<blockquote class="quote"><div class="quote_inner">00007480 Template Templates[0]&nbsp; &nbsp; {...}&nbsp; &nbsp; <br />
+&nbsp;00007480 WORD Count1&nbsp; &nbsp;&nbsp; 0&nbsp; &nbsp;&nbsp; 0000<br />
+&nbsp;00007482 ubyte Count2&nbsp; &nbsp;&nbsp; 8&nbsp; &nbsp;&nbsp; 08<br />
+&nbsp;00007483 bool NoComponents&nbsp; &nbsp;&nbsp; 0&nbsp; &nbsp;&nbsp; 00<br />
+&nbsp;00007484 DWORD Hash[((Count1*256)+Count2)]&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; <br />
+&nbsp;00007516 TDTypes Array[((Count1*256)+Count2)]&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; <br />
+&nbsp; 00007516 TDTypes Array[0]&nbsp; &nbsp; &nbsp; {...}&nbsp; &nbsp; &nbsp; <br />
+<b>&nbsp;&nbsp; 00007516 WORD DataType&nbsp; &nbsp; &nbsp;&nbsp; 768&nbsp; &nbsp; &nbsp;&nbsp; 0003</b><br />
+&nbsp;&nbsp; 00007518 WORD ArrayPointer&nbsp; &nbsp; &nbsp;&nbsp; 2&nbsp; &nbsp; &nbsp;&nbsp; 0200<br />
+&nbsp; 00007520 TDTypes Array[1]&nbsp; &nbsp; &nbsp; {...}&nbsp; &nbsp; &nbsp; <br />
+<b>&nbsp;&nbsp; 00007520 WORD DataType&nbsp; &nbsp; &nbsp;&nbsp; 768&nbsp; &nbsp; &nbsp;&nbsp; 0003</b><br />
+&nbsp;&nbsp; 00007522 WORD ArrayPointer&nbsp; &nbsp; &nbsp;&nbsp; 3&nbsp; &nbsp; &nbsp;&nbsp; 0300<br />
+&nbsp; 00007524 TDTypes Array[2]&nbsp; &nbsp; &nbsp; {...}&nbsp; &nbsp; &nbsp; <br />
+<b>&nbsp;&nbsp; 00007524 WORD DataType&nbsp; &nbsp; &nbsp;&nbsp; 1536&nbsp; &nbsp; &nbsp;&nbsp; 0006</b><br />
+&nbsp;&nbsp; 00007526 WORD ArrayPointer&nbsp; &nbsp; &nbsp;&nbsp; 0&nbsp; &nbsp; &nbsp;&nbsp; 0000<br />
+&nbsp; 00007528 TDTypes Array[3]&nbsp; &nbsp; &nbsp; {...}&nbsp; &nbsp; &nbsp; <br />
+<b>&nbsp;&nbsp; 00007528 WORD DataType&nbsp; &nbsp; &nbsp;&nbsp; 1792&nbsp; &nbsp; &nbsp;&nbsp; 0007</b><br />
+&nbsp;&nbsp; 00007530 WORD ArrayPointer&nbsp; &nbsp; &nbsp;&nbsp; 1&nbsp; &nbsp; &nbsp;&nbsp; 0100<br />
+&nbsp; 00007532 TDTypes Array[4]&nbsp; &nbsp; &nbsp; {...}&nbsp; &nbsp; &nbsp; <br />
+<b>&nbsp;&nbsp; 00007532 WORD DataType&nbsp; &nbsp; &nbsp;&nbsp; 1024&nbsp; &nbsp; &nbsp;&nbsp; 0004</b><br />
+&nbsp;&nbsp; 00007534 WORD ArrayPointer&nbsp; &nbsp; &nbsp;&nbsp; 6&nbsp; &nbsp; &nbsp;&nbsp; 0600<br />
+&nbsp; 00007536 TDTypes Array[5]&nbsp; &nbsp; &nbsp; {...}&nbsp; &nbsp; &nbsp; <br />
+<b>&nbsp;&nbsp; 00007536 WORD DataType&nbsp; &nbsp; &nbsp;&nbsp; 1024&nbsp; &nbsp; &nbsp;&nbsp; 0004</b><br />
+&nbsp;&nbsp; 00007538 WORD ArrayPointer&nbsp; &nbsp; &nbsp;&nbsp; 5&nbsp; &nbsp; &nbsp;&nbsp; 0500<br />
+&nbsp; 00007540 TDTypes Array[6]&nbsp; &nbsp; &nbsp; {...}&nbsp; &nbsp; &nbsp; <br />
+<b>&nbsp;&nbsp; 00007540 WORD DataType&nbsp; &nbsp; &nbsp;&nbsp; 1024&nbsp; &nbsp; &nbsp;&nbsp; 0004</b><br />
+&nbsp;&nbsp; 00007542 WORD ArrayPointer&nbsp; &nbsp; &nbsp;&nbsp; 4&nbsp; &nbsp; &nbsp;&nbsp; 0400<br />
+&nbsp; 00007544 TDTypes Array[7]&nbsp; &nbsp; &nbsp; {...}&nbsp; &nbsp; &nbsp; <br />
+<b>&nbsp;&nbsp; 00007544 WORD DataType&nbsp; &nbsp; &nbsp;&nbsp; 1024&nbsp; &nbsp; &nbsp;&nbsp; 0004</b><br />
+&nbsp;&nbsp; 00007546 WORD ArrayPointer&nbsp; &nbsp; &nbsp;&nbsp; 7&nbsp; &nbsp; &nbsp;&nbsp; 0700<br />
+</div></blockquote>As the array says. These are the datatypes that the Template data is using for each member in the array.<br />
+At least it appears that way.
+</span></div><!-- post_body -->
+
+<div class="post_signature">
+
+<i><b>Apathy Cannot Inspire.<br />
+Ambivalence cannot lead.<br />
+Loved me. Feared me.<br />
+Changed me. Killed me.<br />
+Anything would be something.<br />
+But nothing is worst of all.</b></i>
+</div><!-- post_signature -->
+
+
+
+
+<div class="post_notes">
+<img src="https://pub-55b43e9b8d624769bc634e7f87252764.r2.dev/fable2mod.com/forums/unb_lib/designs/modern/img/write.png" width="17" height="12" alt="" style="position:relative; top:1px;" />
+This post was edited <b>2</b> times, last on 2010-07-27, 11:56 by <a href="/forums/user/6">Keshire</a>.<br />
+</div><!-- post_notes -->
+
+<div style="clear: both;"></div>
+</div><!-- post_content -->
+</div><!-- post_container -->
+<table cellspacing="0" cellpadding="0" border="0" style="table-layout: fixed; empty-cells: show; width: 100%; margin-top: -4px; margin-bottom: 4px;">
+<tr style="height: 6px;">
+	<td style="width: 8px; background: url(https://pub-55b43e9b8d624769bc634e7f87252764.r2.dev/fable2mod.com/forums/unb_lib/designs/modern/img/shadow_ul.png) no-repeat;"></td>
+	<td style="background: url(https://pub-55b43e9b8d624769bc634e7f87252764.r2.dev/fable2mod.com/forums/unb_lib/designs/modern/img/shadow_u.png) repeat-x;"></td>
+	<td style="width: 8px; background: url(https://pub-55b43e9b8d624769bc634e7f87252764.r2.dev/fable2mod.com/forums/unb_lib/designs/modern/img/shadow_ur.png) no-repeat;"></td>
+</tr>
+</table>
+
+
+
+
+<div id="reply_5_cont"></div>
+<script type="text/javascript">toggleReplyCont(5, 0);</script>
+			
+		
+
+
+
+<div class="post_container   " id="p257">
+
+<input type="hidden" id="post_id_6" value="257" />
+
+
+<div class="post_header">
+<span class="post_avatar" style=""><img src="https://pub-55b43e9b8d624769bc634e7f87252764.r2.dev/fable2mod.com/forums/unb_lib/upload/avatar_6.gif"  width="64" height="64" alt="Avatar" /></span>
+
+<div class="post_headinfo">
+<span class="post_actions">
+</span>
+
+<span class="post_username" onclick="setImageId('post_6_moreimg', toggleVisId('post_6_more') == 1, 'unb_lib/designs/modern/img/arrow_down.png', 'unb_lib/designs/modern/img/arrow_right.png')">
+	<img id="post_6_moreimg" src="https://pub-55b43e9b8d624769bc634e7f87252764.r2.dev/fable2mod.com/forums/unb_lib/designs/modern/img/arrow_down.png" alt="" />
+	Keshire</span>
+<span class="post_userinfo"> Administrator</span>
+<span class="post_date">2010-07-28, 06:57</span>
+<span class="post_num"><a href="/forums/post/257">#6</a></span>
+</div><!-- post_headinfo -->
+</div><!-- post_header -->
+
+<div id="post_6_more" class="post_moreinfo">
+Member since Nov 2008 · <a href="/forums/search;nodef=1;Query=6;ResultView=2;InUser=1;Sort=2">29</a> posts<br />
+<small>Group memberships:</small> Administrators, Members<br />
+<div class="post_moreactions">
+<a href="/forums/user/6"><img src="https://pub-55b43e9b8d624769bc634e7f87252764.r2.dev/fable2mod.com/forums/unb_lib/designs/modern/img/vcard.png" alt="" /> Show profile</a>
+ · <a href="/forums/post/257"><img src="https://pub-55b43e9b8d624769bc634e7f87252764.r2.dev/fable2mod.com/forums/unb_lib/designs/modern/img/goto_post.png" alt="" /> Link to this post</a>
+</div><!-- post_moreactions -->
+
+</div><!-- post_moreinfo -->
+<script type="text/javascript">
+//toggleMoreInfo(6, 0);
+setImageId('post_6_moreimg', toggleVisId('post_6_more', 0) == 1, 'unb_lib/designs/modern/img/arrow_down.png', 'unb_lib/designs/modern/img/arrow_right.png')
+</script>
+
+
+
+
+<div class="post_content">
+
+<div class="post_body">
+<span class="abbc">
+<blockquote class="quote"><div class="quote_inner"><div class="qname">Quote by Keshire:</div>For the life of me I can't seem to follow the trail of different parts to make a whole definition.<br />
+<br />
+I think the parent entry in the templates has something to do with it. But I can't figure it out.<br />
+Anyone have any suggestions?<br />
+</div></blockquote><br />
+Like I said in the IRC. Here's the first major problem.<br />
+Lionhead wasn't kind enough to provide us with the 64K Object names referenced in the globals.gdb<br />
+<br />
+<blockquote class="quote"><div class="quote_inner">00010600 F2Enum Hashes[<b>10</b>]&nbsp; &nbsp; PlaceableLight_3 (156565040)&nbsp; &nbsp; 30FE5409<br />
+00010988 F2Enum Hashes[<b>107</b>]&nbsp; &nbsp; PlaceableLight_2 (1436708484)&nbsp; &nbsp; 846EA255<br />
+00012088 F2Enum Hashes[<b>382</b>]&nbsp; &nbsp; PlaceableLight_4 (4008244508)&nbsp; &nbsp; 1CF5E8EE<br />
+00012140 F2Enum Hashes[<b>395</b>]&nbsp; &nbsp; PlaceableLight (4141879894)&nbsp; &nbsp; 5612E0F6<br />
+</div></blockquote><br />
+<blockquote class="quote"><div class="quote_inner">00000228 TData TemplateData[<b>10</b>]&nbsp; &nbsp; {...}&nbsp; &nbsp; <br />
+&nbsp;00000228 dword Offset&nbsp; &nbsp;&nbsp; 780&nbsp; &nbsp;&nbsp; 0C030000<br />
+&nbsp;00000232 F2Enum TemplateData[ubyteAt((24+(ulongAt(8)+(Offset+2))))]&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; <br />
+&nbsp; 00000232 F2Enum TemplateData[0]&nbsp; &nbsp; &nbsp; 630959771&nbsp; &nbsp; &nbsp; <b>9BAE9B25</b><br />
+&nbsp; 00000236 F2Enum TemplateData[1]&nbsp; &nbsp; &nbsp; 573042973&nbsp; &nbsp; &nbsp; 1DF12722<br />
+&nbsp; 00000240 F2Enum TemplateData[2]&nbsp; &nbsp; &nbsp; 584292529&nbsp; &nbsp; &nbsp; B198D322<br />
+00002068 TData TemplateData[<b>107</b>]&nbsp; &nbsp; {...}&nbsp; &nbsp; <br />
+&nbsp;00002068 dword Offset&nbsp; &nbsp;&nbsp; 780&nbsp; &nbsp;&nbsp; 0C030000<br />
+&nbsp;00002072 F2Enum TemplateData[ubyteAt((24+(ulongAt(8)+(Offset+2))))]&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; <br />
+&nbsp; 00002072 F2Enum TemplateData[0]&nbsp; &nbsp; &nbsp; 630959771&nbsp; &nbsp; &nbsp; <b>9BAE9B25</b><br />
+&nbsp; 00002076 F2Enum TemplateData[1]&nbsp; &nbsp; &nbsp; 3180016065&nbsp; &nbsp; &nbsp; C1318BBD<br />
+&nbsp; 00002080 F2Enum TemplateData[2]&nbsp; &nbsp; &nbsp; 3362392244&nbsp; &nbsp; &nbsp; B4086AC8<br />
+00007032 TData TemplateData[<b>382</b>]&nbsp; &nbsp; {...}&nbsp; &nbsp; <br />
+&nbsp;00007032 dword Offset&nbsp; &nbsp;&nbsp; 780&nbsp; &nbsp;&nbsp; 0C030000<br />
+&nbsp;00007036 F2Enum TemplateData[ubyteAt((24+(ulongAt(8)+(Offset+2))))]&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; <br />
+&nbsp; 00007036 F2Enum TemplateData[0]&nbsp; &nbsp; &nbsp; 630959771&nbsp; &nbsp; &nbsp; <b>9BAE9B25</b><br />
+&nbsp; 00007040 F2Enum TemplateData[1]&nbsp; &nbsp; &nbsp; 2612929721&nbsp; &nbsp; &nbsp; B924BE9B<br />
+&nbsp; 00007044 F2Enum TemplateData[2]&nbsp; &nbsp; &nbsp; 2387540578&nbsp; &nbsp; &nbsp; 62FA4E8E<br />
+00007240 TData TemplateData[<b>395</b>]&nbsp; &nbsp; {...}&nbsp; &nbsp; <br />
+&nbsp;00007240 dword Offset&nbsp; &nbsp;&nbsp; 780&nbsp; &nbsp;&nbsp; 0C030000<br />
+&nbsp;00007244 F2Enum TemplateData[ubyteAt((24+(ulongAt(8)+(Offset+2))))]&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; <br />
+&nbsp; 00007244 F2Enum TemplateData[0]&nbsp; &nbsp; &nbsp; 630959771&nbsp; &nbsp; &nbsp; <b>9BAE9B25</b><br />
+&nbsp; 00007248 F2Enum TemplateData[1]&nbsp; &nbsp; &nbsp; 2097400411&nbsp; &nbsp; &nbsp; 5BCA037D<br />
+&nbsp; 00007252 F2Enum TemplateData[2]&nbsp; &nbsp; &nbsp; 3521572834&nbsp; &nbsp; &nbsp; E2EFE6D1<br />
+</div></blockquote><br />
+<blockquote class="quote"><div class="quote_inner">00008260 Template Templates[21]&nbsp; &nbsp; {...}&nbsp; &nbsp; <br />
+&nbsp;00008260 WORD Count1&nbsp; &nbsp;&nbsp; 0&nbsp; &nbsp;&nbsp; 0000<br />
+&nbsp;00008262 ubyte Count2&nbsp; &nbsp;&nbsp; 3&nbsp; &nbsp;&nbsp; 03<br />
+&nbsp;00008263 bool NoComponents&nbsp; &nbsp;&nbsp; 0&nbsp; &nbsp;&nbsp; 00<br />
+&nbsp;00008264 F2Enum Hash[((Count1*256)+Count2)]&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; <br />
+&nbsp; 00008264 F2Enum Hash[0]&nbsp; &nbsp; &nbsp; parent (1600329685)&nbsp; &nbsp; &nbsp; D517635F<br />
+&nbsp; 00008268 F2Enum Hash[1]&nbsp; &nbsp; &nbsp; PhysicsSimpleComponent (1637848783)&nbsp; &nbsp; &nbsp; CF969F61<br />
+&nbsp; 00008272 F2Enum Hash[2]&nbsp; &nbsp; &nbsp; GraphicAppearanceLightComponent (3143743060)&nbsp; &nbsp; &nbsp; 54B661BB<br />
+&nbsp;00008276 TDTypes Array[((Count1*256)+Count2)]&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; <br />
+&nbsp; 00008276 TDTypes Array[0]&nbsp; &nbsp; &nbsp; {...}&nbsp; &nbsp; &nbsp; <br />
+&nbsp;&nbsp; 00008276 WORD DataType&nbsp; &nbsp; &nbsp;&nbsp; 1536&nbsp; &nbsp; &nbsp;&nbsp; 0006<br />
+&nbsp;&nbsp; 00008278 WORD ArrayPointer&nbsp; &nbsp; &nbsp;&nbsp; 0&nbsp; &nbsp; &nbsp;&nbsp; 0000<br />
+&nbsp; 00008280 TDTypes Array[1]&nbsp; &nbsp; &nbsp; {...}&nbsp; &nbsp; &nbsp; <br />
+&nbsp;&nbsp; 00008280 WORD DataType&nbsp; &nbsp; &nbsp;&nbsp; 1536&nbsp; &nbsp; &nbsp;&nbsp; 0006<br />
+&nbsp;&nbsp; 00008282 WORD ArrayPointer&nbsp; &nbsp; &nbsp;&nbsp; 1&nbsp; &nbsp; &nbsp;&nbsp; 0100<br />
+&nbsp; 00008284 TDTypes Array[2]&nbsp; &nbsp; &nbsp; {...}&nbsp; &nbsp; &nbsp; <br />
+&nbsp;&nbsp; 00008284 WORD DataType&nbsp; &nbsp; &nbsp;&nbsp; 1536&nbsp; &nbsp; &nbsp;&nbsp; 0006<br />
+&nbsp;&nbsp; 00008286 WORD ArrayPointer&nbsp; &nbsp; &nbsp;&nbsp; 2&nbsp; &nbsp; &nbsp;&nbsp; 0200<br />
+</div></blockquote><br />
+You'll also notice that these all share the same 'parent'. And all the data is datatype 1536.<br />
+<br />
+For PlaceableLight_3:<br />
+<blockquote class="quote"><div class="quote_inner">Parent:<br />
+00010728 F2Enum Hashes[42]&nbsp; &nbsp; 630959771&nbsp; &nbsp; <b>9BAE9B25</b><br />
+PhysicsSimpleComponent:<br />
+00010712 F2Enum Hashes[38]&nbsp; &nbsp; 573042973&nbsp; &nbsp; 1DF12722<br />
+GraphicAppearanceLightComponent<br />
+00010716 F2Enum Hashes[39]&nbsp; &nbsp; 584292529&nbsp; &nbsp; B198D322<br />
+<br />
+<br />
+</div></blockquote><br />
+<blockquote class="quote"><div class="quote_inner">00013292 UnknownHashStruct Hashes[34]&nbsp; &nbsp; {...}&nbsp; &nbsp; <br />
+&nbsp;00013292 F2Enum Hash&nbsp; &nbsp;&nbsp; 3095895906&nbsp; &nbsp;&nbsp; 629F87B8<br />
+&nbsp;00013296 F2Enum Hash&nbsp; &nbsp;&nbsp; 630959771&nbsp; &nbsp;&nbsp; <b>9BAE9B25</b><br />
+</div></blockquote><br />
+Hashes[42] (Uses same simple light template)<br />
+parent:<br />
+Not located in default.gdb hashtable (Looks to be located in global.gdb hashtable)
+</span></div><!-- post_body -->
+
+<div class="post_signature">
+
+<i><b>Apathy Cannot Inspire.<br />
+Ambivalence cannot lead.<br />
+Loved me. Feared me.<br />
+Changed me. Killed me.<br />
+Anything would be something.<br />
+But nothing is worst of all.</b></i>
+</div><!-- post_signature -->
+
+
+
+
+<div class="post_notes">
+<img src="https://pub-55b43e9b8d624769bc634e7f87252764.r2.dev/fable2mod.com/forums/unb_lib/designs/modern/img/write.png" width="17" height="12" alt="" style="position:relative; top:1px;" />
+This post was edited on 2010-07-28, 07:10 by <a href="/forums/user/6">Keshire</a>.<br />
+</div><!-- post_notes -->
+
+<div style="clear: both;"></div>
+</div><!-- post_content -->
+</div><!-- post_container -->
+<table cellspacing="0" cellpadding="0" border="0" style="table-layout: fixed; empty-cells: show; width: 100%; margin-top: -4px; margin-bottom: 4px;">
+<tr style="height: 6px;">
+	<td style="width: 8px; background: url(https://pub-55b43e9b8d624769bc634e7f87252764.r2.dev/fable2mod.com/forums/unb_lib/designs/modern/img/shadow_ul.png) no-repeat;"></td>
+	<td style="background: url(https://pub-55b43e9b8d624769bc634e7f87252764.r2.dev/fable2mod.com/forums/unb_lib/designs/modern/img/shadow_u.png) repeat-x;"></td>
+	<td style="width: 8px; background: url(https://pub-55b43e9b8d624769bc634e7f87252764.r2.dev/fable2mod.com/forums/unb_lib/designs/modern/img/shadow_ur.png) no-repeat;"></td>
+</tr>
+</table>
+
+
+
+
+<div id="reply_6_cont"></div>
+<script type="text/javascript">toggleReplyCont(6, 0);</script>
+			
+		
+
+
+
+<div class="post_container oddcount  " id="p258">
+
+<input type="hidden" id="post_id_7" value="258" />
+
+
+<div class="post_header">
+<span class="post_avatar" style=""><img src="https://pub-55b43e9b8d624769bc634e7f87252764.r2.dev/fable2mod.com/forums/unb_lib/upload/avatar_6.gif"  width="64" height="64" alt="Avatar" /></span>
+
+<div class="post_headinfo">
+<span class="post_actions">
+</span>
+
+<span class="post_username" onclick="setImageId('post_7_moreimg', toggleVisId('post_7_more') == 1, 'unb_lib/designs/modern/img/arrow_down.png', 'unb_lib/designs/modern/img/arrow_right.png')">
+	<img id="post_7_moreimg" src="https://pub-55b43e9b8d624769bc634e7f87252764.r2.dev/fable2mod.com/forums/unb_lib/designs/modern/img/arrow_down.png" alt="" />
+	Keshire</span>
+<span class="post_userinfo"> Administrator</span>
+<span class="post_date">2010-07-28, 10:14</span>
+<span class="post_num"><a href="/forums/post/258">#7</a></span>
+</div><!-- post_headinfo -->
+</div><!-- post_header -->
+
+<div id="post_7_more" class="post_moreinfo">
+Member since Nov 2008 · <a href="/forums/search;nodef=1;Query=6;ResultView=2;InUser=1;Sort=2">29</a> posts<br />
+<small>Group memberships:</small> Administrators, Members<br />
+<div class="post_moreactions">
+<a href="/forums/user/6"><img src="https://pub-55b43e9b8d624769bc634e7f87252764.r2.dev/fable2mod.com/forums/unb_lib/designs/modern/img/vcard.png" alt="" /> Show profile</a>
+ · <a href="/forums/post/258"><img src="https://pub-55b43e9b8d624769bc634e7f87252764.r2.dev/fable2mod.com/forums/unb_lib/designs/modern/img/goto_post.png" alt="" /> Link to this post</a>
+</div><!-- post_moreactions -->
+
+</div><!-- post_moreinfo -->
+<script type="text/javascript">
+//toggleMoreInfo(7, 0);
+setImageId('post_7_moreimg', toggleVisId('post_7_more', 0) == 1, 'unb_lib/designs/modern/img/arrow_down.png', 'unb_lib/designs/modern/img/arrow_right.png')
+</script>
+
+
+
+
+<div class="post_content">
+
+<div class="post_body">
+<span class="abbc">
+Here's a quick run down of an object defined in a level.<br /><div style="border-top:1px solid #000000; margin:8px 0;"></div>
+worlds/albion/demondoors/bowerlakedd/defaultscenario/defaultscenario.save<br />
+<div class="code">&lt;id_C896E493 name="DefaultLayer" load="AlwaysOn"&gt;<br />
+&nbsp; &lt;Entity name="ChestWooden"&gt;0x2B689B0F&lt;/Entity&gt;<br />
+&nbsp; **snip**<br />
+&lt;/id_C896E493&gt;</div><br /><div style="border-top:1px solid #000000; margin:8px 0;"></div> 
+<br />
+worlds/albion/demondoors/bowerlakedd/defaultscenario/defaultscenario.gdb<br />
+Look up in the HashIndex<br />
+<div class="code">00014436 F2Enum Hashes[87]&nbsp; &nbsp; 728275727&nbsp; &nbsp; 0F9B682B</div><br /><div style="border-top:1px solid #000000; margin:8px 0;"></div> 
+<br />
+Link it to Data<br />
+<div class="code">00001424 TData TemplateData[87]&nbsp; &nbsp; {...}&nbsp; &nbsp; <br />
+&nbsp;00001424 dword Offset&nbsp; &nbsp;&nbsp; 2408&nbsp; &nbsp;&nbsp; 68090000<br />
+&nbsp;00001428 F2Enum TemplateData[ubyteAt((24+(ulongAt(8)+(Offset+2))))]&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; <br />
+&nbsp; 00001428 F2Enum TemplateData[0]&nbsp; &nbsp; &nbsp; 609432412&nbsp; &nbsp; &nbsp; 5C335324<br />
+&nbsp; 00001432 F2Enum TemplateData[1]&nbsp; &nbsp; &nbsp; 2350119763&nbsp; &nbsp; &nbsp; 53FB138C<br />
+&nbsp; 00001436 F2Enum TemplateData[2]&nbsp; &nbsp; &nbsp; 491717816&nbsp; &nbsp; &nbsp; B8044F1D</div><br /><div style="border-top:1px solid #000000; margin:8px 0;"></div> 
+<br />
+Follow the offset to see what the data is<br />
+<div class="code">00013612 Template Templates[52]&nbsp; &nbsp; {...}&nbsp; &nbsp; <br />
+&nbsp;00013612 WORD Count1&nbsp; &nbsp;&nbsp; 0&nbsp; &nbsp;&nbsp; 0000<br />
+&nbsp;00013614 ubyte Count2&nbsp; &nbsp;&nbsp; 3&nbsp; &nbsp;&nbsp; 03<br />
+&nbsp;00013615 bool NoComponents&nbsp; &nbsp;&nbsp; 0&nbsp; &nbsp;&nbsp; 00<br />
+&nbsp;00013616 F2Enum Hash[((Count1*256)+Count2)]&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; <br />
+&nbsp; 00013616 F2Enum Hash[0]&nbsp; &nbsp; &nbsp; InventoryComponent (477985652)&nbsp; &nbsp; &nbsp; 747B7D1C<br />
+&nbsp; 00013620 F2Enum Hash[1]&nbsp; &nbsp; &nbsp; parent (1600329685)&nbsp; &nbsp; &nbsp; D517635F<br />
+&nbsp; 00013624 F2Enum Hash[2]&nbsp; &nbsp; &nbsp; PhysicsSimulationKeyframedComponent (1796701648)&nbsp; &nbsp; &nbsp; D07D176B<br />
+&nbsp;00013628 TDTypes Array[((Count1*256)+Count2)]&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; <br />
+&nbsp; 00013628 TDTypes Array[0]&nbsp; &nbsp; &nbsp; {...}&nbsp; &nbsp; &nbsp; <br />
+&nbsp;&nbsp; 00013628 WORD DataType&nbsp; &nbsp; &nbsp;&nbsp; 1536&nbsp; &nbsp; &nbsp;&nbsp; 0006<br />
+&nbsp;&nbsp; 00013630 WORD ArrayPointer&nbsp; &nbsp; &nbsp;&nbsp; 1&nbsp; &nbsp; &nbsp;&nbsp; 0100<br />
+&nbsp; 00013632 TDTypes Array[1]&nbsp; &nbsp; &nbsp; {...}&nbsp; &nbsp; &nbsp; <br />
+&nbsp;&nbsp; 00013632 WORD DataType&nbsp; &nbsp; &nbsp;&nbsp; 1536&nbsp; &nbsp; &nbsp;&nbsp; 0006<br />
+&nbsp;&nbsp; 00013634 WORD ArrayPointer&nbsp; &nbsp; &nbsp;&nbsp; 2&nbsp; &nbsp; &nbsp;&nbsp; 0200<br />
+&nbsp; 00013636 TDTypes Array[2]&nbsp; &nbsp; &nbsp; {...}&nbsp; &nbsp; &nbsp; <br />
+&nbsp;&nbsp; 00013636 WORD DataType&nbsp; &nbsp; &nbsp;&nbsp; 1536&nbsp; &nbsp; &nbsp;&nbsp; 0006<br />
+&nbsp;&nbsp; 00013638 WORD ArrayPointer&nbsp; &nbsp; &nbsp;&nbsp; 0&nbsp; &nbsp; &nbsp;&nbsp; 0000</div>Datatypes of 1536 are in the HashIndex<br />
+<br /><div style="border-top:1px solid #000000; margin:8px 0;"></div>
+We'll follow the inventory<br />
+<div class="code">00014368 F2Enum Hashes[70]&nbsp; &nbsp; 609432412&nbsp; &nbsp; 5C335324<br />
+<br />
+00001160 TData TemplateData[70]&nbsp; &nbsp; {...}&nbsp; &nbsp; <br />
+&nbsp;00001160 dword Offset&nbsp; &nbsp;&nbsp; 2388&nbsp; &nbsp;&nbsp; 54090000<br />
+&nbsp;00001164 F2Enum TemplateData[ubyteAt((24+(ulongAt(8)+(Offset+2))))]&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; <br />
+&nbsp; 00001164 F2Enum TemplateData[0]&nbsp; &nbsp; &nbsp; 3051855988&nbsp; &nbsp; &nbsp; 74A0E7B5<br />
+&nbsp; 00001168 F2Enum TemplateData[1]&nbsp; &nbsp; &nbsp; 2806057977&nbsp; &nbsp; &nbsp; F90B41A7<br />
+<br />
+00013592 Template Templates[51]&nbsp; &nbsp; {...}&nbsp; &nbsp; <br />
+&nbsp;00013592 WORD Count1&nbsp; &nbsp;&nbsp; 0&nbsp; &nbsp;&nbsp; 0000<br />
+&nbsp;00013594 ubyte Count2&nbsp; &nbsp;&nbsp; 2&nbsp; &nbsp;&nbsp; 02<br />
+&nbsp;00013595 bool NoComponents&nbsp; &nbsp;&nbsp; 1&nbsp; &nbsp;&nbsp; 01<br />
+&nbsp;00013596 F2Enum Hash[((Count1*256)+Count2)]&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; <br />
+&nbsp; 00013596 F2Enum Hash[0]&nbsp; &nbsp; &nbsp; parent (1600329685)&nbsp; &nbsp; &nbsp; D517635F<br />
+&nbsp; 00013600 F2Enum Hash[1]&nbsp; &nbsp; &nbsp; InitialItems (2619647245)&nbsp; &nbsp; &nbsp; 0DA5249C<br />
+&nbsp;00013604 TDTypes Array[((Count1*256)+Count2)]&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; <br />
+&nbsp; 00013604 TDTypes Array[0]&nbsp; &nbsp; &nbsp; {...}&nbsp; &nbsp; &nbsp; <br />
+&nbsp;&nbsp; 00013604 WORD DataType&nbsp; &nbsp; &nbsp;&nbsp; 1536&nbsp; &nbsp; &nbsp;&nbsp; 0006<br />
+&nbsp;&nbsp; 00013606 WORD ArrayPointer&nbsp; &nbsp; &nbsp;&nbsp; 0&nbsp; &nbsp; &nbsp;&nbsp; 0000<br />
+&nbsp; 00013608 TDTypes Array[1]&nbsp; &nbsp; &nbsp; {...}&nbsp; &nbsp; &nbsp; <br />
+&nbsp;&nbsp; 00013608 WORD DataType&nbsp; &nbsp; &nbsp;&nbsp; 1536&nbsp; &nbsp; &nbsp;&nbsp; 0006<br />
+&nbsp;&nbsp; 00013610 WORD ArrayPointer&nbsp; &nbsp; &nbsp;&nbsp; 1&nbsp; &nbsp; &nbsp;&nbsp; 0100</div><br /><div style="border-top:1px solid #000000; margin:8px 0;"></div>
+Follow InitialItems<br />
+<div class="code">00015656 F2Enum Hashes[392]&nbsp; &nbsp; 2806057977&nbsp; &nbsp; F90B41A7<br />
+<br />
+00006828 TData TemplateData[392]&nbsp; &nbsp; {...}&nbsp; &nbsp; <br />
+&nbsp;00006828 dword Offset&nbsp; &nbsp;&nbsp; 2368&nbsp; &nbsp;&nbsp; 40090000<br />
+&nbsp;00006832 F2Enum TemplateData[ubyteAt((24+(ulongAt(8)+(Offset+2))))]&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; <br />
+&nbsp; 00006832 F2Enum TemplateData[0]&nbsp; &nbsp; &nbsp; 3109589189&nbsp; &nbsp; &nbsp; C59058B9<br />
+&nbsp; 00006836 F2Enum TemplateData[1]&nbsp; &nbsp; &nbsp; 3193368916&nbsp; &nbsp; &nbsp; 54F156BE<br />
+<br />
+00013572 Template Templates[50]&nbsp; &nbsp; {...}&nbsp; &nbsp; <br />
+&nbsp;00013572 WORD Count1&nbsp; &nbsp;&nbsp; 0&nbsp; &nbsp;&nbsp; 0000<br />
+&nbsp;00013574 ubyte Count2&nbsp; &nbsp;&nbsp; 2&nbsp; &nbsp;&nbsp; 02<br />
+&nbsp;00013575 bool NoComponents&nbsp; &nbsp;&nbsp; 1&nbsp; &nbsp;&nbsp; 01<br />
+&nbsp;00013576 F2Enum Hash[((Count1*256)+Count2)]&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; <br />
+&nbsp; 00013576 F2Enum Hash[0]&nbsp; &nbsp; &nbsp; cutlass (1319964932)&nbsp; &nbsp; &nbsp; 0411AD4E<br />
+&nbsp; 00013580 F2Enum Hash[1]&nbsp; &nbsp; &nbsp; parent (1600329685)&nbsp; &nbsp; &nbsp; D517635F<br />
+&nbsp;00013584 TDTypes Array[((Count1*256)+Count2)]&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; <br />
+&nbsp; 00013584 TDTypes Array[0]&nbsp; &nbsp; &nbsp; {...}&nbsp; &nbsp; &nbsp; <br />
+&nbsp;&nbsp; 00013584 WORD DataType&nbsp; &nbsp; &nbsp;&nbsp; 1792&nbsp; &nbsp; &nbsp;&nbsp; 0007<br />
+&nbsp;&nbsp; 00013586 WORD ArrayPointer&nbsp; &nbsp; &nbsp;&nbsp; 1&nbsp; &nbsp; &nbsp;&nbsp; 0100<br />
+&nbsp; 00013588 TDTypes Array[1]&nbsp; &nbsp; &nbsp; {...}&nbsp; &nbsp; &nbsp; <br />
+&nbsp;&nbsp; 00013588 WORD DataType&nbsp; &nbsp; &nbsp;&nbsp; 1536&nbsp; &nbsp; &nbsp;&nbsp; 0006<br />
+&nbsp;&nbsp; 00013590 WORD ArrayPointer&nbsp; &nbsp; &nbsp;&nbsp; 0&nbsp; &nbsp; &nbsp;&nbsp; 0000</div><br /><div style="border-top:1px solid #000000; margin:8px 0;"></div>
+And that is where the trail ends. The entry for the 'cutlass' is B95890C5.<br />
+There's no string for it. But it looks to be in the HashIndex of the global.gdb (Object 46,704 out of 64,360) <img src="https://pub-55b43e9b8d624769bc634e7f87252764.r2.dev/fable2mod.com/forums/unb_lib/designs/_smile/unb/sceptic.png" title=":/" alt=":/" style="vertical-align:middle;width:15px;height:15px;" class="smilie" />
+</span></div><!-- post_body -->
+
+<div class="post_signature">
+
+<i><b>Apathy Cannot Inspire.<br />
+Ambivalence cannot lead.<br />
+Loved me. Feared me.<br />
+Changed me. Killed me.<br />
+Anything would be something.<br />
+But nothing is worst of all.</b></i>
+</div><!-- post_signature -->
+
+
+
+
+
+<div style="clear: both;"></div>
+</div><!-- post_content -->
+</div><!-- post_container -->
+<table cellspacing="0" cellpadding="0" border="0" style="table-layout: fixed; empty-cells: show; width: 100%; margin-top: -4px; margin-bottom: 4px;">
+<tr style="height: 6px;">
+	<td style="width: 8px; background: url(https://pub-55b43e9b8d624769bc634e7f87252764.r2.dev/fable2mod.com/forums/unb_lib/designs/modern/img/shadow_ul.png) no-repeat;"></td>
+	<td style="background: url(https://pub-55b43e9b8d624769bc634e7f87252764.r2.dev/fable2mod.com/forums/unb_lib/designs/modern/img/shadow_u.png) repeat-x;"></td>
+	<td style="width: 8px; background: url(https://pub-55b43e9b8d624769bc634e7f87252764.r2.dev/fable2mod.com/forums/unb_lib/designs/modern/img/shadow_ur.png) no-repeat;"></td>
+</tr>
+</table>
+
+
+
+
+<div id="reply_7_cont"></div>
+<script type="text/javascript">toggleReplyCont(7, 0);</script>
+			
+		
+
+
+
+<div class="post_container   " id="p259">
+
+<input type="hidden" id="post_id_8" value="259" />
+
+
+<div class="post_header">
+<span class="post_avatar" style=""><img src="https://pub-55b43e9b8d624769bc634e7f87252764.r2.dev/fable2mod.com/forums/unb_lib/upload/avatar_6.gif"  width="64" height="64" alt="Avatar" /></span>
+
+<div class="post_headinfo">
+<span class="post_actions">
+</span>
+
+<span class="post_username" onclick="setImageId('post_8_moreimg', toggleVisId('post_8_more') == 1, 'unb_lib/designs/modern/img/arrow_down.png', 'unb_lib/designs/modern/img/arrow_right.png')">
+	<img id="post_8_moreimg" src="https://pub-55b43e9b8d624769bc634e7f87252764.r2.dev/fable2mod.com/forums/unb_lib/designs/modern/img/arrow_down.png" alt="" />
+	Keshire</span>
+<span class="post_userinfo"> Administrator</span>
+<span class="post_date">2010-07-28, 12:31</span>
+<span class="post_num"><a href="/forums/post/259">#8</a></span>
+</div><!-- post_headinfo -->
+</div><!-- post_header -->
+
+<div id="post_8_more" class="post_moreinfo">
+Member since Nov 2008 · <a href="/forums/search;nodef=1;Query=6;ResultView=2;InUser=1;Sort=2">29</a> posts<br />
+<small>Group memberships:</small> Administrators, Members<br />
+<div class="post_moreactions">
+<a href="/forums/user/6"><img src="https://pub-55b43e9b8d624769bc634e7f87252764.r2.dev/fable2mod.com/forums/unb_lib/designs/modern/img/vcard.png" alt="" /> Show profile</a>
+ · <a href="/forums/post/259"><img src="https://pub-55b43e9b8d624769bc634e7f87252764.r2.dev/fable2mod.com/forums/unb_lib/designs/modern/img/goto_post.png" alt="" /> Link to this post</a>
+</div><!-- post_moreactions -->
+
+</div><!-- post_moreinfo -->
+<script type="text/javascript">
+//toggleMoreInfo(8, 0);
+setImageId('post_8_moreimg', toggleVisId('post_8_more', 0) == 1, 'unb_lib/designs/modern/img/arrow_down.png', 'unb_lib/designs/modern/img/arrow_right.png')
+</script>
+
+
+
+
+<div class="post_content">
+
+<div class="post_body">
+<span class="abbc">
+This should be good enough for someone to write a usable app. I'd do it myself but I'm good at taking things apart. Not putting things together. I amazingly have very little coding skill...<br />
+<br />
+Edit: Correction on the actual template data.<br />
+<blockquote class="quote"><div class="quote_inner">typedef struct TData<br />
+{<br />
+dword&nbsp; &nbsp; Offset;<br />
+dword&nbsp; &nbsp; TemplateData[<b>(ushortAt(24+ulongAt(0x08)+Offset)*256)</b>+(ubyteAt(24+ulongAt(0x08)+Offset+2))];<br />
+&nbsp;&nbsp;&nbsp; <br />
+//24byte header+TDataSize+Offset<br />
+//Need to jump to template offset to find the array and data types.<br />
+}TData;<br />
+</div></blockquote><br />
+I apparently forgot to take into account the 2 exceptions I found in the global.gdb that were filled with animation states.
+</span></div><!-- post_body -->
+
+<div class="post_signature">
+
+<i><b>Apathy Cannot Inspire.<br />
+Ambivalence cannot lead.<br />
+Loved me. Feared me.<br />
+Changed me. Killed me.<br />
+Anything would be something.<br />
+But nothing is worst of all.</b></i>
+</div><!-- post_signature -->
+
+
+
+
+<div class="post_notes">
+<img src="https://pub-55b43e9b8d624769bc634e7f87252764.r2.dev/fable2mod.com/forums/unb_lib/designs/modern/img/write.png" width="17" height="12" alt="" style="position:relative; top:1px;" />
+This post was edited on 2010-07-29, 09:17 by <a href="/forums/user/6">Keshire</a>.<br />
+</div><!-- post_notes -->
+
+<div style="clear: both;"></div>
+</div><!-- post_content -->
+</div><!-- post_container -->
+<table cellspacing="0" cellpadding="0" border="0" style="table-layout: fixed; empty-cells: show; width: 100%; margin-top: -4px; margin-bottom: 4px;">
+<tr style="height: 6px;">
+	<td style="width: 8px; background: url(https://pub-55b43e9b8d624769bc634e7f87252764.r2.dev/fable2mod.com/forums/unb_lib/designs/modern/img/shadow_ul.png) no-repeat;"></td>
+	<td style="background: url(https://pub-55b43e9b8d624769bc634e7f87252764.r2.dev/fable2mod.com/forums/unb_lib/designs/modern/img/shadow_u.png) repeat-x;"></td>
+	<td style="width: 8px; background: url(https://pub-55b43e9b8d624769bc634e7f87252764.r2.dev/fable2mod.com/forums/unb_lib/designs/modern/img/shadow_ur.png) no-repeat;"></td>
+</tr>
+</table>
+
+
+
+
+<div id="reply_8_cont"></div>
+<script type="text/javascript">toggleReplyCont(8, 0);</script>
+			
+		
+
+
+
+<div class="post_container oddcount  last" id="p260">
+
+<input type="hidden" id="post_id_9" value="260" />
+
+
+<div class="post_header">
+<span class="post_avatar" style=""><img src="https://pub-55b43e9b8d624769bc634e7f87252764.r2.dev/fable2mod.com/forums/unb_lib/upload/avatar_6.gif"  width="64" height="64" alt="Avatar" /></span>
+
+<div class="post_headinfo">
+<span class="post_actions">
+</span>
+
+<span class="post_username" onclick="setImageId('post_9_moreimg', toggleVisId('post_9_more') == 1, 'unb_lib/designs/modern/img/arrow_down.png', 'unb_lib/designs/modern/img/arrow_right.png')">
+	<img id="post_9_moreimg" src="https://pub-55b43e9b8d624769bc634e7f87252764.r2.dev/fable2mod.com/forums/unb_lib/designs/modern/img/arrow_down.png" alt="" />
+	Keshire</span>
+<span class="post_userinfo"> Administrator</span>
+<span class="post_date">2010-07-29, 13:28</span>
+<span class="post_num"><a href="/forums/post/260">#9</a></span>
+</div><!-- post_headinfo -->
+</div><!-- post_header -->
+
+<div id="post_9_more" class="post_moreinfo">
+Member since Nov 2008 · <a href="/forums/search;nodef=1;Query=6;ResultView=2;InUser=1;Sort=2">29</a> posts<br />
+<small>Group memberships:</small> Administrators, Members<br />
+<div class="post_moreactions">
+<a href="/forums/user/6"><img src="https://pub-55b43e9b8d624769bc634e7f87252764.r2.dev/fable2mod.com/forums/unb_lib/designs/modern/img/vcard.png" alt="" /> Show profile</a>
+ · <a href="/forums/post/260"><img src="https://pub-55b43e9b8d624769bc634e7f87252764.r2.dev/fable2mod.com/forums/unb_lib/designs/modern/img/goto_post.png" alt="" /> Link to this post</a>
+</div><!-- post_moreactions -->
+
+</div><!-- post_moreinfo -->
+<script type="text/javascript">
+//toggleMoreInfo(9, 0);
+setImageId('post_9_moreimg', toggleVisId('post_9_more', 0) == 1, 'unb_lib/designs/modern/img/arrow_down.png', 'unb_lib/designs/modern/img/arrow_right.png')
+</script>
+
+
+
+
+<div class="post_content">
+<div class="post_subject">
+	<small>In reply to post <b><a href="/forums/post/258">#7</a></b></small><br />
+</div><!-- post_subject -->
+
+<div class="post_body">
+<span class="abbc">
+<blockquote class="quote"><div class="quote_inner"><div class="qname">Quote by Keshire on 2010-07-28, 10:14:</div>And that is where the trail ends. The entry for the 'cutlass' is B95890C5.<br />
+There's no string for it. But it looks to be in the HashIndex of the global.gdb (Object 46,704 out of 64,360) <img src="https://pub-55b43e9b8d624769bc634e7f87252764.r2.dev/fable2mod.com/forums/unb_lib/designs/_smile/unb/sceptic.png" title=":/" alt=":/" style="vertical-align:middle;width:15px;height:15px;" class="smilie" /><br />
+</div></blockquote><br />
+Couldn't help myself.<br />
+<blockquote class="quote"><div class="quote_inner">00116496 F2Enum Hash[((Count1*256)+Count2)]&nbsp; &nbsp; &nbsp; &nbsp; <br />
+&nbsp;00116496 F2Enum Hash[0]&nbsp; &nbsp;&nbsp; GraphicAppearanceStaticMeshComponent (701452497)&nbsp; &nbsp;&nbsp; D150CF29<br />
+&nbsp;00116500 F2Enum Hash[1]&nbsp; &nbsp;&nbsp; parent (1600329685)&nbsp; &nbsp;&nbsp; D517635F<br />
+&nbsp;00116504 F2Enum Hash[2]&nbsp; &nbsp;&nbsp; <b>AugmentableComponent </b>(2647211099)&nbsp; &nbsp;&nbsp; 5B3CC99D<br />
+&nbsp;00116508 F2Enum Hash[3]&nbsp; &nbsp;&nbsp; InventoryItemComponent (3274801411)&nbsp; &nbsp;&nbsp; 038131C3<br />
+&nbsp;00116512 F2Enum Hash[4]&nbsp; &nbsp;&nbsp; ShopItemComponent (3737407585)&nbsp; &nbsp;&nbsp; 6150C4DE<br />
+&nbsp;00116516 F2Enum Hash[5]&nbsp; &nbsp;&nbsp; PhysicsSimulationDynamicComponent (4236924869)&nbsp; &nbsp;&nbsp; C5578AFC<br /><div style="border-top:1px solid #000000; margin:8px 0;"></div>
+00116192 F2Enum Hash[((Count1*256)+Count2)]&nbsp; &nbsp; &nbsp; &nbsp; <br />
+&nbsp;00116192 F2Enum Hash[0]&nbsp; &nbsp;&nbsp; InitialAugmentations (620492766)&nbsp; &nbsp;&nbsp; DEF7FB24<br />
+&nbsp;00116196 F2Enum Hash[1]&nbsp; &nbsp;&nbsp; parent (1600329685)&nbsp; &nbsp;&nbsp; D517635F<br /><div style="border-top:1px solid #000000; margin:8px 0;"></div>
+00116172 F2Enum Hash[((Count1*256)+Count2)]&nbsp; &nbsp; &nbsp; &nbsp; <br />
+&nbsp;00116172 F2Enum Hash[0]&nbsp; &nbsp;&nbsp; parent (1600329685)&nbsp; &nbsp;&nbsp; D517635F<br />
+&nbsp;00116176 F2Enum Hash[1]&nbsp; &nbsp;&nbsp; Augmentation1 (4243843982)&nbsp; &nbsp;&nbsp; 8EEBF3FC<br /><div style="border-top:1px solid #000000; margin:8px 0;"></div>
+00116404 F2Enum Hash[((Count1*256)+Count2)]&nbsp; &nbsp; &nbsp; &nbsp; <br />
+&nbsp;00116404 F2Enum Hash[0]&nbsp; &nbsp;&nbsp; <b>SecondaryType </b>(1336311185)&nbsp; &nbsp;&nbsp; 917DA64F<br />
+&nbsp;00116408 F2Enum Hash[1]&nbsp; &nbsp;&nbsp; PrimaryType (1573305757)&nbsp; &nbsp;&nbsp; 9DBDC65D<br />
+&nbsp;00116412 F2Enum Hash[2]&nbsp; &nbsp;&nbsp; parent (1600329685)&nbsp; &nbsp;&nbsp; D517635F<br />
+<br />
+PrimaryType = NULL<br /><div style="border-top:1px solid #000000; margin:8px 0;"></div>
+00170460 F2Enum Hash[((Count1*256)+Count2)]&nbsp; &nbsp; &nbsp; &nbsp; <br />
+&nbsp;00170460 F2Enum Hash[0]&nbsp; &nbsp;&nbsp; Type (370440381)&nbsp; &nbsp;&nbsp; BD781416<br />
+&nbsp;00170464 F2Enum Hash[1]&nbsp; &nbsp;&nbsp; Rarity (727892164)&nbsp; &nbsp;&nbsp; C4C0622B<br />
+&nbsp;00170468 F2Enum Hash[2]&nbsp; &nbsp;&nbsp; parent (1600329685)&nbsp; &nbsp;&nbsp; D517635F<br />
+&nbsp;00170472 F2Enum Hash[3]&nbsp; &nbsp;&nbsp; NameTag (2505418492)&nbsp; &nbsp;&nbsp; FCA65595<br />
+&nbsp;00170476 F2Enum Hash[4]&nbsp; &nbsp;&nbsp; Value (2837136060)&nbsp; &nbsp;&nbsp; BC421BA9<br /><div style="border-top:1px solid #000000; margin:8px 0;"></div>
+No more links other than the parent<br />
+00879788 dword TemplateData[((ushortAt((24+(ulongAt(8)+Offset)))*256)+ubyteAt((24+(ulongAt(8)+(Offset+2)))))]&nbsp; &nbsp; &nbsp; &nbsp; <br />
+&nbsp;00879788 dword TemplateData[0]&nbsp; &nbsp;&nbsp; 25&nbsp; &nbsp;&nbsp; 19000000<br />
+&nbsp;00879792 dword TemplateData[1]&nbsp; &nbsp;&nbsp; 1&nbsp; &nbsp;&nbsp; 01000000<br />
+&nbsp;00879796 dword TemplateData[2]&nbsp; &nbsp;&nbsp; 3911116391&nbsp; &nbsp;&nbsp; 67E61EE9<br />
+&nbsp;00879800 dword TemplateData[3]&nbsp; &nbsp;&nbsp; LUCK (2822797726)&nbsp; &nbsp;&nbsp; 9E7940A8<br />
+&nbsp;00879804 dword TemplateData[4]&nbsp; &nbsp;&nbsp; 15&nbsp; &nbsp;&nbsp; 0F000000<br />
+<br />
+scripts/miscellaneous/augmentationtype.lua<br />
+EAugmentationType = {<br />
+&nbsp;&nbsp;&nbsp; AUGMENTATION_LUCK = 25,<br />
+}<br />
+</div></blockquote><br />
+Booyah. There's the Luck augment you get from the Bowerstone Lake Demon Door.<br />
+<br />
+Here's the parent tree:<br />
+<blockquote class="quote"><div class="quote_inner">00106380 F2Enum Hash[((Count1*256)+Count2)]&nbsp; &nbsp; &nbsp; &nbsp; <br />
+Initial parent is null<br /><div style="border-top:1px solid #000000; margin:8px 0;"></div>
+00161608 F2Enum Hash[((Count1*256)+Count2)]&nbsp; &nbsp; &nbsp; &nbsp; <br />
+&nbsp;00161608 F2Enum Hash[0]&nbsp; &nbsp;&nbsp; parent (1600329685)&nbsp; &nbsp;&nbsp; D517635F<br />
+&nbsp;00161612 F2Enum Hash[1]&nbsp; &nbsp;&nbsp; WhereaboutsComponent (2251436529)&nbsp; &nbsp;&nbsp; F1313286<br />
+&nbsp;00161616 F2Enum Hash[2]&nbsp; &nbsp;&nbsp; GraphicAppearanceComponent (2813783894)&nbsp; &nbsp;&nbsp; 56EFB6A7<br />
+&nbsp;00161620 F2Enum Hash[3]&nbsp; &nbsp;&nbsp; MapwhoComponent (3894095192)&nbsp; &nbsp;&nbsp; 582D1BE8<br />
+&nbsp;00161624 F2Enum Hash[4]&nbsp; &nbsp;&nbsp; ObjectComponent (4054183609)&nbsp; &nbsp;&nbsp; B9EEA5F1<br /><div style="border-top:1px solid #000000; margin:8px 0;"></div>
+00142224 F2Enum Hash[((Count1*256)+Count2)]&nbsp; &nbsp; &nbsp; &nbsp; <br />
+&nbsp;00142224 F2Enum Hash[0]&nbsp; &nbsp;&nbsp; GraphicAppearanceStaticMeshComponent (701452497)&nbsp; &nbsp;&nbsp; D150CF29<br />
+&nbsp;00142228 F2Enum Hash[1]&nbsp; &nbsp;&nbsp; TargetedComponent (993900026)&nbsp; &nbsp;&nbsp; FAB53D3B<br />
+&nbsp;00142232 F2Enum Hash[2]&nbsp; &nbsp;&nbsp; parent (1600329685)&nbsp; &nbsp;&nbsp; D517635F<br />
+&nbsp;00142236 F2Enum Hash[3]&nbsp; &nbsp;&nbsp; OnActionUseComponent (1819328514)&nbsp; &nbsp;&nbsp; 02C0706C<br />
+&nbsp;00142240 F2Enum Hash[4]&nbsp; &nbsp;&nbsp; GiftComponent (2576591284)&nbsp; &nbsp;&nbsp; B4A99399<br />
+&nbsp;00142244 F2Enum Hash[5]&nbsp; &nbsp;&nbsp; InventoryItemComponent (3274801411)&nbsp; &nbsp;&nbsp; 038131C3<br />
+&nbsp;00142248 F2Enum Hash[6]&nbsp; &nbsp;&nbsp; ShopItemComponent (3737407585)&nbsp; &nbsp;&nbsp; 6150C4DE<br />
+&nbsp;00142252 F2Enum Hash[7]&nbsp; &nbsp;&nbsp; PhysicsSimulationDynamicComponent (4236924869)&nbsp; &nbsp;&nbsp; C5578AFC<br /><div style="border-top:1px solid #000000; margin:8px 0;"></div>
+00116860 F2Enum Hash[((Count1*256)+Count2)]&nbsp; &nbsp; &nbsp; &nbsp; <br />
+&nbsp;00116860 F2Enum Hash[0]&nbsp; &nbsp;&nbsp; GraphicAppearanceStaticMeshComponent (701452497)&nbsp; &nbsp;&nbsp; D150CF29<br />
+&nbsp;00116864 F2Enum Hash[1]&nbsp; &nbsp;&nbsp; parent (1600329685)&nbsp; &nbsp;&nbsp; D517635F<br />
+&nbsp;00116868 F2Enum Hash[2]&nbsp; &nbsp;&nbsp; GiftComponent (2576591284)&nbsp; &nbsp;&nbsp; B4A99399<br />
+&nbsp;00116872 F2Enum Hash[3]&nbsp; &nbsp;&nbsp; AugmentableComponent (2647211099)&nbsp; &nbsp;&nbsp; 5B3CC99D<br />
+&nbsp;00116876 F2Enum Hash[4]&nbsp; &nbsp;&nbsp; InventoryItemComponent (3274801411)&nbsp; &nbsp;&nbsp; 038131C3<br />
+&nbsp;00116880 F2Enum Hash[5]&nbsp; &nbsp;&nbsp; ShopItemComponent (3737407585)&nbsp; &nbsp;&nbsp; 6150C4DE<br />
+&nbsp;00116884 F2Enum Hash[6]&nbsp; &nbsp;&nbsp; PhysicsSimulationDynamicComponent (4236924869)&nbsp; &nbsp;&nbsp; C5578AFC<br /><div style="border-top:1px solid #000000; margin:8px 0;"></div>
+The object referenced by the chest in the Demon Door (See above)<br />
+00116496 F2Enum Hash[((Count1*256)+Count2)]&nbsp; &nbsp; &nbsp; &nbsp; <br />
+&nbsp;00116496 F2Enum Hash[0]&nbsp; &nbsp;&nbsp; GraphicAppearanceStaticMeshComponent (701452497)&nbsp; &nbsp;&nbsp; D150CF29<br />
+&nbsp;00116500 F2Enum Hash[1]&nbsp; &nbsp;&nbsp; parent (1600329685)&nbsp; &nbsp;&nbsp; D517635F<br />
+&nbsp;00116504 F2Enum Hash[2]&nbsp; &nbsp;&nbsp; <b>AugmentableComponent </b>(2647211099)&nbsp; &nbsp;&nbsp; 5B3CC99D<br />
+&nbsp;00116508 F2Enum Hash[3]&nbsp; &nbsp;&nbsp; InventoryItemComponent (3274801411)&nbsp; &nbsp;&nbsp; 038131C3<br />
+&nbsp;00116512 F2Enum Hash[4]&nbsp; &nbsp;&nbsp; ShopItemComponent (3737407585)&nbsp; &nbsp;&nbsp; 6150C4DE<br />
+&nbsp;00116516 F2Enum Hash[5]&nbsp; &nbsp;&nbsp; PhysicsSimulationDynamicComponent (4236924869)&nbsp; &nbsp;&nbsp; C5578AFC<br />
+</div></blockquote>
+</span></div><!-- post_body -->
+
+<div class="post_signature">
+
+<i><b>Apathy Cannot Inspire.<br />
+Ambivalence cannot lead.<br />
+Loved me. Feared me.<br />
+Changed me. Killed me.<br />
+Anything would be something.<br />
+But nothing is worst of all.</b></i>
+</div><!-- post_signature -->
+
+
+
+
+<div class="post_notes">
+<img src="https://pub-55b43e9b8d624769bc634e7f87252764.r2.dev/fable2mod.com/forums/unb_lib/designs/modern/img/write.png" width="17" height="12" alt="" style="position:relative; top:1px;" />
+This post was edited on 2010-07-29, 13:40 by <a href="/forums/user/6">Keshire</a>.<br />
+</div><!-- post_notes -->
+
+<div style="clear: both;"></div>
+</div><!-- post_content -->
+</div><!-- post_container -->
+<table cellspacing="0" cellpadding="0" border="0" style="table-layout: fixed; empty-cells: show; width: 100%; margin-top: -4px; margin-bottom: 4px;">
+<tr style="height: 6px;">
+	<td style="width: 8px; background: url(https://pub-55b43e9b8d624769bc634e7f87252764.r2.dev/fable2mod.com/forums/unb_lib/designs/modern/img/shadow_ul.png) no-repeat;"></td>
+	<td style="background: url(https://pub-55b43e9b8d624769bc634e7f87252764.r2.dev/fable2mod.com/forums/unb_lib/designs/modern/img/shadow_u.png) repeat-x;"></td>
+	<td style="width: 8px; background: url(https://pub-55b43e9b8d624769bc634e7f87252764.r2.dev/fable2mod.com/forums/unb_lib/designs/modern/img/shadow_ur.png) no-repeat;"></td>
+</tr>
+</table>
+
+
+
+
+<div id="reply_9_cont"></div>
+<script type="text/javascript">toggleReplyCont(9, 0);</script>
+		</div>
+	<a id="postlistbottom"></a>
+
+	<!-- default reply container -->
+
+	<script type="text/javascript">//<![CDATA[
+
+	var ALTCHARS_NOTE = "No alternative characters available for your last input.";
+	//]]></script>
+
+	<div id="reply_0_cont">
+	<div id="reply_form">
+
+	<div class="reply_container">
+	<div class="reply_form">
+	<form id="posteditor_form" action="/forums/forum.php?req=post" method="post" onsubmit="return false" data-archived="1">
+	<input type="hidden" name="action" value="add" />
+	<input type="hidden" name="forum" value="9" />
+	<input type="hidden" name="thread" value="10" />
+	<input type="hidden" name="replyto" id="reply_to_postid" value="0" />
+
+	<div class="reply_content">
+	<span class="reply_close_link"><a href="javascript:replyTo(0)">Close</a></span>
+	<span class="reply_close_link"><a href="javascript:resizeBoxId('reply_message', -80, true)">Smaller –</a></span>
+	<span class="reply_close_link"><a href="javascript:resizeBoxId('reply_message', +80, true)">Larger +</a></span>
+	Reply to this post:<br />
+	<div class="outerTextarea100pc">
+	<textarea id="reply_message" class="reply_message" name="Msg" rows="10" cols="40" onkeydown="return UnbTextKeydownHandler(this)" onkeypress="return UnbCheckLength(this, 10000)" onkeyup="UnbCheckLength(this, 10000); UnbTextKeyup(event, this)" onblur="return UnbCheckLength(this, 10000)" onfocus="UnbCheckLength(this, 0)" tabindex="4"></textarea>
+	</div>
+	</div><!-- reply_content -->
+
+		<div class="reply_controls">
+	Verification code: <img src="/forums/forum.php?prog_id=unb476&amp;req=veriword" alt="VeriCode" style="vertical-align: middle;" /> Please enter the word from the image into the text field below. (Type the letters only, lower case is okay.) <input type="text" name="veriword" size="6" maxlength="6" tabindex="5" />
+	</div><!-- reply_controls -->
+	
+	<div class="reply_controls">
+	<!-- no space between buttons -->
+	<input type="submit" class="defaultbutton" name="save" id="savebutton" value="Reply" accesskey="s" title="Alt+S or Ctrl+Enter" onclick="disableObj('savebutton');" tabindex="6"	/><input type="submit" name="preview" id="previewbutton" value="Preview" accesskey="p" title="Alt+P" tabindex="7" />
+
+	<input type="button" value="B" style="font-weight: bold;" title="Bold font" onclick="UnbEditorDoCmd(event, 'bold');"
+	/><input type="button" value="I" style="font-style: italic;" title="Italic font" onclick="UnbEditorDoCmd(event, 'italic');"
+	/><input type="button" value="U" style="text-decoration: underline;" title="Underline" onclick="UnbEditorDoCmd(event, 'underline');"
+	/><input type="button" value="S" style="text-decoration: line-through;" title="Line through" onclick="UnbEditorDoCmd(event, 'strike');"
+	/><input type="button" value="M" style="font-family: monospace;" title="Fixed width font" onclick="UnbEditorDoCmd(event, 'mono');"
+	/>
+	<input type="button" value="Quote" title="Insert a quote (with Shift key: interrupt quote)" onclick="UnbEditorDoCmd(event, 'quote');"
+	/><input type="button" value="Link" title="Insert a link (with Shift key: Move text cursor to target)" onclick="UnbEditorDoCmd(event, 'url');"
+	/>
+	<input type="button" value="" class="colourbutton" style="width: 13px; background-color: crimson;" title="Red" onclick="UnbEditorDoCmd(event, 'color', 'crimson');"
+	/><input type="button" value="" class="colourbutton" style="width: 13px; background-color: orange;" title="Orange" onclick="UnbEditorDoCmd(event, 'color', 'orange');"
+	/><input type="button" value="" class="colourbutton" style="width: 13px; background-color: limegreen;" title="Green" onclick="UnbEditorDoCmd(event, 'color', 'limegreen');"
+	/><input type="button" value="" class="colourbutton" style="width: 13px; background-color: deepskyblue;" title="Light blue" onclick="UnbEditorDoCmd(event, 'color', 'deepskyblue');"
+	/><input type="button" value="" class="colourbutton" style="width: 13px; background-color: blue;" title="Blue" onclick="UnbEditorDoCmd(event, 'color', 'blue');"
+	/><input type="button" value="" class="colourbutton" style="width: 13px; background-color: darkviolet;" title="Violet" onclick="UnbEditorDoCmd(event, 'color', 'darkviolet');"
+	/><input type="button" value="" class="colourbutton" style="width: 13px; background-color: gray;" title="Grey" onclick="UnbEditorDoCmd(event, 'color', 'gray');"
+	/>
+
+	<input type="button" id="reply_button1" value="Smileys" onclick="toggleVisId('reply_smilies', SelectButton(this))"
+	/><input type="button" id="reply_button2" value="Special characters" onclick="toggleVisId('reply_specialchars', SelectButton(this))" />
+	</div><!-- reply_controls -->
+
+		<div id="reply_smilies" class="reply_controls">
+	Smileys:
+		<span class="smiliebutton" onclick="UnbInsertText(' :-) ');" title=":-)"><img src="https://pub-55b43e9b8d624769bc634e7f87252764.r2.dev/fable2mod.com/forums/unb_lib/designs/_smile/unb/smile.png" title=":-)" alt=":-)" style="vertical-align:middle;width:15px;height:15px;" class="smilie" /></span>
+		<span class="smiliebutton" onclick="UnbInsertText(' ;-) ');" title=";-)"><img src="https://pub-55b43e9b8d624769bc634e7f87252764.r2.dev/fable2mod.com/forums/unb_lib/designs/_smile/unb/wink.png" title=";-)" alt=";-)" style="vertical-align:middle;width:15px;height:15px;" class="smilie" /></span>
+		<span class="smiliebutton" onclick="UnbInsertText(' :-D ');" title=":-D"><img src="https://pub-55b43e9b8d624769bc634e7f87252764.r2.dev/fable2mod.com/forums/unb_lib/designs/_smile/unb/grin.png" title=":-D" alt=":-D" style="vertical-align:middle;width:15px;height:15px;" class="smilie" /></span>
+		<span class="smiliebutton" onclick="UnbInsertText(' :-p ');" title=":-p"><img src="https://pub-55b43e9b8d624769bc634e7f87252764.r2.dev/fable2mod.com/forums/unb_lib/designs/_smile/unb/razz.png" title=":-p" alt=":-p" style="vertical-align:middle;width:15px;height:15px;" class="smilie" /></span>
+		<span class="smiliebutton" onclick="UnbInsertText(' :blush: ');" title=":blush:"><img src="https://pub-55b43e9b8d624769bc634e7f87252764.r2.dev/fable2mod.com/forums/unb_lib/designs/_smile/unb/blush.png" title=":blush:" alt=":blush:" style="vertical-align:middle;width:15px;height:15px;" class="smilie" /></span>
+		<span class="smiliebutton" onclick="UnbInsertText(' :cool: ');" title=":cool:"><img src="https://pub-55b43e9b8d624769bc634e7f87252764.r2.dev/fable2mod.com/forums/unb_lib/designs/_smile/unb/cool.png" title=":cool:" alt=":cool:" style="vertical-align:middle;width:15px;height:15px;" class="smilie" /></span>
+		<span class="smiliebutton" onclick="UnbInsertText(' :rolleyes: ');" title=":rolleyes:"><img src="https://pub-55b43e9b8d624769bc634e7f87252764.r2.dev/fable2mod.com/forums/unb_lib/designs/_smile/unb/rolleyes.gif" title=":rolleyes:" alt=":rolleyes:" style="vertical-align:middle;width:15px;height:15px;" class="smilie" /></span>
+		<span class="smiliebutton" onclick="UnbInsertText(' :huh: ');" title=":huh:"><img src="https://pub-55b43e9b8d624769bc634e7f87252764.r2.dev/fable2mod.com/forums/unb_lib/designs/_smile/unb/huh.png" title=":huh:" alt=":huh:" style="vertical-align:middle;width:15px;height:15px;" class="smilie" /></span>
+		<span class="smiliebutton" onclick="UnbInsertText(' :-/ ');" title=":-/"><img src="https://pub-55b43e9b8d624769bc634e7f87252764.r2.dev/fable2mod.com/forums/unb_lib/designs/_smile/unb/sceptic.png" title=":-/" alt=":-/" style="vertical-align:middle;width:15px;height:15px;" class="smilie" /></span>
+		<span class="smiliebutton" onclick="UnbInsertText(' &lt;_&lt; ');" title="&lt;_&lt;"><img src="https://pub-55b43e9b8d624769bc634e7f87252764.r2.dev/fable2mod.com/forums/unb_lib/designs/_smile/unb/annoyed.png" title="&lt;_&lt;" alt="&lt;_&lt;" style="vertical-align:middle;width:15px;height:15px;" class="smilie" /></span>
+		<span class="smiliebutton" onclick="UnbInsertText(' :-( ');" title=":-("><img src="https://pub-55b43e9b8d624769bc634e7f87252764.r2.dev/fable2mod.com/forums/unb_lib/designs/_smile/unb/sad.png" title=":-(" alt=":-(" style="vertical-align:middle;width:15px;height:15px;" class="smilie" /></span>
+		<span class="smiliebutton" onclick="UnbInsertText(' :\x27( ');" title=":&#39;("><img src="https://pub-55b43e9b8d624769bc634e7f87252764.r2.dev/fable2mod.com/forums/unb_lib/designs/_smile/unb/cry.png" title=":'(" alt=":'(" style="vertical-align:middle;width:15px;height:15px;" class="smilie" /></span>
+		<span class="smiliebutton" onclick="UnbInsertText(' :#: ');" title=":#:"><img src="https://pub-55b43e9b8d624769bc634e7f87252764.r2.dev/fable2mod.com/forums/unb_lib/designs/_smile/unb/angry.png" title=":#:" alt=":#:" style="vertical-align:middle;width:15px;height:15px;" class="smilie" /></span>
+		<span class="smiliebutton" onclick="UnbInsertText(' :scared: ');" title=":scared:"><img src="https://pub-55b43e9b8d624769bc634e7f87252764.r2.dev/fable2mod.com/forums/unb_lib/designs/_smile/unb/scared.gif" title=":scared:" alt=":scared:" style="vertical-align:middle;width:15px;height:15px;" class="smilie" /></span>
+		<span class="smiliebutton" onclick="UnbInsertText(' 8-( ');" title="8-("><img src="https://pub-55b43e9b8d624769bc634e7f87252764.r2.dev/fable2mod.com/forums/unb_lib/designs/_smile/unb/shocked.png" title="8-(" alt="8-(" style="vertical-align:middle;width:15px;height:15px;" class="smilie" /></span>
+		<span class="smiliebutton" onclick="UnbInsertText(' :nuts: ');" title=":nuts:"><img src="https://pub-55b43e9b8d624769bc634e7f87252764.r2.dev/fable2mod.com/forums/unb_lib/designs/_smile/unb/nuts.gif" title=":nuts:" alt=":nuts:" style="vertical-align:middle;width:22px;height:15px;" class="smilie" /></span>
+		<span class="smiliebutton" onclick="UnbInsertText(' :-O ');" title=":-O"><img src="https://pub-55b43e9b8d624769bc634e7f87252764.r2.dev/fable2mod.com/forums/unb_lib/designs/_smile/unb/yawn.gif" title=":-O" alt=":-O" style="vertical-align:middle;width:16px;height:15px;" class="smilie" /></span>
+		</div><!-- reply_controls -->
+	<script type="text/javascript">toggleVisId('reply_smilies', 0);</script>
+	
+	<div id="reply_specialchars" class="reply_controls">
+	Special characters:
+	<span id="altchars"></span>
+	</div><!-- reply_controls -->
+	<script type="text/javascript">toggleVisId('reply_specialchars', 0);</script>
+
+	<script type="text/javascript">//<![CDATA[
+	var textbox = getel("reply_message");
+	function myCtrlEnter(e)
+	{
+		if (getel("savebutton").disabled) return;
+		disableObj("savebutton");
+		getel("posteditor_form").submit();
+	}
+	UnbGlobalRegisterKeyHandler(13, 0, 2, myCtrlEnter);
+	UnbShowChars("");
+	//]]></script>
+
+	</form>
+	</div><!-- reply_form -->
+	</div><!-- reply_container -->
+		<table cellspacing="0" cellpadding="0" border="0" style="table-layout: fixed; empty-cells: show; width: 100%; margin-top: -6px; margin-bottom: 6px;">
+<tr style="height: 6px;">
+	<td style="width: 8px; background: url(https://pub-55b43e9b8d624769bc634e7f87252764.r2.dev/fable2mod.com/forums/unb_lib/designs/modern/img/shadow_ul.png) no-repeat;"></td>
+	<td style="background: url(https://pub-55b43e9b8d624769bc634e7f87252764.r2.dev/fable2mod.com/forums/unb_lib/designs/modern/img/shadow_u.png) repeat-x;"></td>
+	<td style="width: 8px; background: url(https://pub-55b43e9b8d624769bc634e7f87252764.r2.dev/fable2mod.com/forums/unb_lib/designs/modern/img/shadow_ur.png) no-repeat;"></td>
+</tr>
+</table>
+
+	</div><!-- #reply_form -->
+	</div><!-- #reply_0_cont -->
+
+	<script type="text/javascript">toggleReplyCont(0, 0);</script>
+
+	
+	
+	<a id="bottom"></a>
+
+	
+
+<div class="jumpandsearchbox">
+<div class="jumpforumbox"><form id="jumpforum" action="/forums/forum.php?req=main" method="get">Go to forum <input type="hidden" name="req" value="main" /><select class="text" name="id" onchange="this.form.submit();"><option value="0" class="forum">Overview</option><option value="9" selected="selected" class="forum"> Archive</option></select> <input type="submit" class="button" value="Go to" /><br /></form>
+</div>
+</div>
+
+
+
+<div class="foot_container">
+
+	<div class="foot_logincontrol">
+	<form action="/forums/forum.php?id=10&amp;key=F5A495E3&amp;module=thread&amp;req=setuser" method="post" onsubmit="return false" data-archived="1">Not logged in. <input type="text" class="text" name="LoginName" value="Name/ID" size="10" maxlength="40" tabindex="1" title="Enter username or ID" onfocus="if (this.value=='Name/ID') this.value='';" onblur="if (this.value=='') this.value='Name/ID';" style="width: 7em;" /> <input type="password" class="text" name="LoginPassword" value="****" size="10" maxlength="40" tabindex="2" title="Enter password" onfocus="if (this.value=='****') this.value='';" onblur="if (this.value=='') this.value='****';" style="width: 7em;" /> <input type="submit" class="button" value="Login" tabindex="3" /> &middot; <a href="http://newsboard.unclassified.de/docs/usage/register#forgot-password">Lost password</a> &middot; <em>Registration disabled</em></form>	</div>
+
+	<div class="foot_content">
+	<div>
+		This board is powered by the <a href="http://newsboard.unclassified.de">Unclassified NewsBoard</a> software,
+		20150713-dev,
+		&copy; 2003-2015 by Yves Goergen
+	</div>
+
+			<div>
+			Page created in 28.5 s (7.4 s) &middot;
+			51 database queries in 28.4 s		</div>
+	
+	<div>
+		Current time: 2026-12-23, 00:57:45 (UTC -07:00)
+	</div>
+
+	
+	</div>
+
+</div><!-- foot_container -->
+
+
+</body>
+</html>

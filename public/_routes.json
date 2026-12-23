@@ -1,6 +1,7 @@
 {
   "version": 1,
   "include": [
+    "/forums/forum.php",
     "/wiki/lib/exe/css.php",
     "/wiki/lib/exe/jquery.php",
     "/wiki/lib/exe/js.php",
