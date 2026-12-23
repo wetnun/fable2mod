@@ -15,7 +15,7 @@
 
 html
 {
-	background: #FFFFFF url(https://pub-55b43e9b8d624769bc634e7f87252764.r2.dev/fable2mod.com/forums/unb_lib/designs/modern/img/back_hlines.png);
+	background: #FFFFFF url(https://assets.fable2mod.com/fable2mod.com/forums/unb_lib/designs/modern/img/back_hlines.png);
 	color: #000000;
 	cursor: default;
 }
@@ -117,12 +117,12 @@ h1
 	font-size: 1em;
 	font-weight: normal;
 	color: #404040;
-	background: url(https://pub-55b43e9b8d624769bc634e7f87252764.r2.dev/fable2mod.com/forums/unb_lib/designs/modern/img/caption_back.png) center left no-repeat;
+	background: url(https://assets.fable2mod.com/fable2mod.com/forums/unb_lib/designs/modern/img/caption_back.png) center left no-repeat;
 }
 
 tr.hover:hover td
 {
-	background: url(https://pub-55b43e9b8d624769bc634e7f87252764.r2.dev/fable2mod.com/forums/unb_lib/designs/modern/img/shade_bk5.png);
+	background: url(https://assets.fable2mod.com/fable2mod.com/forums/unb_lib/designs/modern/img/shade_bk5.png);
 }
 
 .nowrap
@@ -133,7 +133,7 @@ tr.hover:hover td
 .img_trans_back
 {
 	border: solid 1px #DDDDDD;
-	background: url(https://pub-55b43e9b8d624769bc634e7f87252764.r2.dev/fable2mod.com/forums/unb_lib/designs/modern/img/trans_back.png);
+	background: url(https://assets.fable2mod.com/fable2mod.com/forums/unb_lib/designs/modern/img/trans_back.png);
 }
 
 /* -------------------- PAGE HEAD -------------------- */
@@ -163,9 +163,9 @@ ul.head_navigation li
 ul.head_navigation li a
 {
 	/* navi link background with grey gradient: */
-	background: url(https://pub-55b43e9b8d624769bc634e7f87252764.r2.dev/fable2mod.com/forums/unb_lib/designs/modern/img/navlink_back.png) bottom repeat-x;
+	background: url(https://assets.fable2mod.com/fable2mod.com/forums/unb_lib/designs/modern/img/navlink_back.png) bottom repeat-x;
 	/* flat navi link background: */
-	/*background: url(https://pub-55b43e9b8d624769bc634e7f87252764.r2.dev/fable2mod.com/forums/unb_lib/designs/modern/img/shade_bk6.png);*/
+	/*background: url(https://assets.fable2mod.com/fable2mod.com/forums/unb_lib/designs/modern/img/shade_bk6.png);*/
 	border: solid 1px #CCCCCC;
 	border-bottom: none;
 	margin-right: 4px;
@@ -184,23 +184,23 @@ ul.head_navigation li.active
 ul.head_navigation li.active a
 {
 	/* active navi link background with white gradient: */
-	background: url(https://pub-55b43e9b8d624769bc634e7f87252764.r2.dev/fable2mod.com/forums/unb_lib/designs/modern/img/navlink_active_back.png) bottom repeat-x;
+	background: url(https://assets.fable2mod.com/fable2mod.com/forums/unb_lib/designs/modern/img/navlink_active_back.png) bottom repeat-x;
 	/* flat active navi link background: */
-	/*background: url(https://pub-55b43e9b8d624769bc634e7f87252764.r2.dev/fable2mod.com/forums/unb_lib/designs/modern/img/shade_wh15.png);*/
+	/*background: url(https://assets.fable2mod.com/fable2mod.com/forums/unb_lib/designs/modern/img/shade_wh15.png);*/
 	border-bottom: solid 1px #FFFFFF;
 }
 ul.head_navigation li a:hover
 {
-	background: url(https://pub-55b43e9b8d624769bc634e7f87252764.r2.dev/fable2mod.com/forums/unb_lib/designs/modern/img/shade_wh15.png);
+	background: url(https://assets.fable2mod.com/fable2mod.com/forums/unb_lib/designs/modern/img/shade_wh15.png);
 	/* dark hover navi link background: */
-	/*background: url(https://pub-55b43e9b8d624769bc634e7f87252764.r2.dev/fable2mod.com/forums/unb_lib/designs/modern/img/shade_bk13.png);
+	/*background: url(https://assets.fable2mod.com/fable2mod.com/forums/unb_lib/designs/modern/img/shade_bk13.png);
 	border-bottom-color: #ECECEC;*/
 	color: #0051F6;
 }
 ul.head_navigation li a:active,
 ul.head_navigation li a:focus
 {
-	background: url(https://pub-55b43e9b8d624769bc634e7f87252764.r2.dev/fable2mod.com/forums/unb_lib/designs/modern/img/shade_wh15.png);
+	background: url(https://assets.fable2mod.com/fable2mod.com/forums/unb_lib/designs/modern/img/shade_wh15.png);
 	border-bottom: solid 1px #FFFFFF;
 	color: #0051F6;
 }
@@ -312,7 +312,7 @@ option span.light  /* used for lighter hierarchy lines in the dropdown tree */
 }
 .advanced_options_content
 {
-	background: url(https://pub-55b43e9b8d624769bc634e7f87252764.r2.dev/fable2mod.com/forums/unb_lib/designs/modern/img/shade_bk3.png);
+	background: url(https://assets.fable2mod.com/fable2mod.com/forums/unb_lib/designs/modern/img/shade_bk3.png);
 	padding: 3px 5px 4px 5px;
 }
 .advanced_option
@@ -346,7 +346,7 @@ table.thread_split_data td.leftcol
 }
 .thread_split_post .head > div
 {
-	background: url(https://pub-55b43e9b8d624769bc634e7f87252764.r2.dev/fable2mod.com/forums/unb_lib/designs/modern/img/shade_gn7.png);
+	background: url(https://assets.fable2mod.com/fable2mod.com/forums/unb_lib/designs/modern/img/shade_gn7.png);
 	padding: 2px 4px;
 }
 .thread_split_post .checkbox
@@ -378,7 +378,7 @@ input[type="password"],
 textarea
 {
 	border: solid 1px #C0C0C0;
-	background: #FFFFFF url(https://pub-55b43e9b8d624769bc634e7f87252764.r2.dev/fable2mod.com/forums/unb_lib/designs/modern/img/textbox-back.png) repeat-x;
+	background: #FFFFFF url(https://assets.fable2mod.com/fable2mod.com/forums/unb_lib/designs/modern/img/textbox-back.png) repeat-x;
 	color: #000000;
 	padding: 1px 0px 1px 2px;
 
@@ -505,7 +505,7 @@ input[type="button"][disabled].defaultbutton:focus,
 input[type="submit"][disabled].defaultbutton:focus
 {
 	border: solid 1px #C0C0C0;
-	background: #E7E7E7 url(https://pub-55b43e9b8d624769bc634e7f87252764.r2.dev/fable2mod.com/forums/unb_lib/designs/modern/img/button_back.png) repeat-x;
+	background: #E7E7E7 url(https://assets.fable2mod.com/fable2mod.com/forums/unb_lib/designs/modern/img/button_back.png) repeat-x;
 	padding: 0px 3px;
 	cursor: pointer;
 }
@@ -519,7 +519,7 @@ input[type="button"].defaultbutton:focus,
 input[type="submit"].defaultbutton:focus
 {
 	border: solid 1px #5580DD;
-	background: #D7DBF7 url(https://pub-55b43e9b8d624769bc634e7f87252764.r2.dev/fable2mod.com/forums/unb_lib/designs/modern/img/button_back_hover.png) repeat-x;
+	background: #D7DBF7 url(https://assets.fable2mod.com/fable2mod.com/forums/unb_lib/designs/modern/img/button_back_hover.png) repeat-x;
 }
 input[type="button"]:active,
 input[type="submit"]:active,
@@ -529,7 +529,7 @@ input[type="button"].selected,
 input[type="submit"].selected
 {
 	border: solid 1px #5580DD;
-	background: #D7DBF7 url(https://pub-55b43e9b8d624769bc634e7f87252764.r2.dev/fable2mod.com/forums/unb_lib/designs/modern/img/button_back_pushed.png) repeat-x;
+	background: #D7DBF7 url(https://assets.fable2mod.com/fable2mod.com/forums/unb_lib/designs/modern/img/button_back_pushed.png) repeat-x;
 }
 input[type="button"][disabled],
 input[type="submit"][disabled],

@@ -15,7 +15,7 @@ div.categories_container
 }
 div.categories
 {
-	background: url(https://pub-55b43e9b8d624769bc634e7f87252764.r2.dev/fable2mod.com/forums/unb_lib/designs/modern/img/shade_bk3.png);
+	background: url(https://assets.fable2mod.com/fable2mod.com/forums/unb_lib/designs/modern/img/shade_bk3.png);
 	padding: 0;
 }
 
@@ -33,13 +33,13 @@ div.categories a.selected
 {
 	padding: 2px 4px;
 	border: solid 1px #CCCCCC;
-	background: url(https://pub-55b43e9b8d624769bc634e7f87252764.r2.dev/fable2mod.com/forums/unb_lib/designs/modern/img/shade_bk9.png);
+	background: url(https://assets.fable2mod.com/fable2mod.com/forums/unb_lib/designs/modern/img/shade_bk9.png);
 }
 div.categories a:hover
 {
 	padding: 2px 4px;
 	border: solid 1px #CCCCCC;
-	background: url(https://pub-55b43e9b8d624769bc634e7f87252764.r2.dev/fable2mod.com/forums/unb_lib/designs/modern/img/shade_bk3.png);
+	background: url(https://assets.fable2mod.com/fable2mod.com/forums/unb_lib/designs/modern/img/shade_bk3.png);
 }
 div.categories .text
 {
@@ -73,14 +73,14 @@ div.categories .newgroup
 	font-size: 1em;
 	font-weight: bold;
 	color: black;
-	background: url(https://pub-55b43e9b8d624769bc634e7f87252764.r2.dev/fable2mod.com/forums/unb_lib/designs/modern/img/shade_bk13.png);
+	background: url(https://assets.fable2mod.com/fable2mod.com/forums/unb_lib/designs/modern/img/shade_bk13.png);
 	padding: 2px 5px;
 }
 
 .page_content
 {
 	padding: 7px 5px;
-	background: url(https://pub-55b43e9b8d624769bc634e7f87252764.r2.dev/fable2mod.com/forums/unb_lib/designs/modern/img/shade_bl9.png);
+	background: url(https://assets.fable2mod.com/fable2mod.com/forums/unb_lib/designs/modern/img/shade_bl9.png);
 }
 
 .page_content .option
@@ -139,7 +139,7 @@ div.categories .newgroup
 {
 	border-top: solid 1px #CCCCCC;
 	padding: 6px;
-	background: url(https://pub-55b43e9b8d624769bc634e7f87252764.r2.dev/fable2mod.com/forums/unb_lib/designs/modern/img/shade_bl9.png);
+	background: url(https://assets.fable2mod.com/fable2mod.com/forums/unb_lib/designs/modern/img/shade_bl9.png);
 	text-align: center;
 }
 
@@ -168,7 +168,7 @@ h2.forumname
 }
 .page_content .plugin.oddcount
 {
-	background: url(https://pub-55b43e9b8d624769bc634e7f87252764.r2.dev/fable2mod.com/forums/unb_lib/designs/modern/img/shade_bk2.png);
+	background: url(https://assets.fable2mod.com/fable2mod.com/forums/unb_lib/designs/modern/img/shade_bk2.png);
 }
 .page_content .plugin.disabled .name
 {

@@ -35,12 +35,12 @@
 .thread_content
 {
 	padding: 5px 5px 5px 5px;
-	background: url(https://pub-55b43e9b8d624769bc634e7f87252764.r2.dev/fable2mod.com/forums/unb_lib/designs/modern/img/shade_gn13.png);
+	background: url(https://assets.fable2mod.com/fable2mod.com/forums/unb_lib/designs/modern/img/shade_gn13.png);
 	min-height: 22px;   /* moved note threads consist of a single line only and the icon gets too low then */
 }
 .thread_content.important
 {
-	background: url(https://pub-55b43e9b8d624769bc634e7f87252764.r2.dev/fable2mod.com/forums/unb_lib/designs/modern/img/shade_or13.png);
+	background: url(https://assets.fable2mod.com/fable2mod.com/forums/unb_lib/designs/modern/img/shade_or13.png);
 }
 
 .thread_content.thread_separator

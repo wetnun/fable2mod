@@ -25,11 +25,11 @@
 .announcement_content
 {
 	padding: 3px 5px 4px 5px;
-	background: url(https://pub-55b43e9b8d624769bc634e7f87252764.r2.dev/fable2mod.com/forums/unb_lib/designs/modern/img/shade_ye13.png);
+	background: url(https://assets.fable2mod.com/fable2mod.com/forums/unb_lib/designs/modern/img/shade_ye13.png);
 }
 .announcement_content.important
 {
-	background: url(https://pub-55b43e9b8d624769bc634e7f87252764.r2.dev/fable2mod.com/forums/unb_lib/designs/modern/img/shade_re9.png);
+	background: url(https://assets.fable2mod.com/fable2mod.com/forums/unb_lib/designs/modern/img/shade_re9.png);
 }
 
 .announcement_content.thread_separator

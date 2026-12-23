@@ -70,7 +70,7 @@ img.smilie
 
 .post_header
 {
-	background: #E0E0E0 url(https://pub-55b43e9b8d624769bc634e7f87252764.r2.dev/fable2mod.com/forums/unb_lib/designs/modern/img/posthead_back.png) repeat-x;
+	background: #E0E0E0 url(https://assets.fable2mod.com/fable2mod.com/forums/unb_lib/designs/modern/img/posthead_back.png) repeat-x;
 	padding: 3px 5px;
 	vertical-align: bottom;
 }
@@ -123,7 +123,7 @@ img.smilie
 
 .post_moreinfo
 {
-	background: #E4E4E4 url(https://pub-55b43e9b8d624769bc634e7f87252764.r2.dev/fable2mod.com/forums/unb_lib/designs/modern/img/vcard_half.png) no-repeat 3px 6px;
+	background: #E4E4E4 url(https://assets.fable2mod.com/fable2mod.com/forums/unb_lib/designs/modern/img/vcard_half.png) no-repeat 3px 6px;
 	padding: 3px 5px 3px 21px;
 	color: #404040;
 }
@@ -156,13 +156,13 @@ img.smilie
 
 .post_content
 {
-	background: url(https://pub-55b43e9b8d624769bc634e7f87252764.r2.dev/fable2mod.com/forums/unb_lib/designs/modern/img/shade_gn13.png);
+	background: url(https://assets.fable2mod.com/fable2mod.com/forums/unb_lib/designs/modern/img/shade_gn13.png);
 	padding: 5px 5px 3px;
 	text-align: justify;
 }
 .post_container.oddcount .post_content
 {
-	background: url(https://pub-55b43e9b8d624769bc634e7f87252764.r2.dev/fable2mod.com/forums/unb_lib/designs/modern/img/shade_bl13.png);
+	background: url(https://assets.fable2mod.com/fable2mod.com/forums/unb_lib/designs/modern/img/shade_bl13.png);
 }
 .abbc div.code
 {
@@ -247,7 +247,7 @@ img.smilie
 
 .poll_content
 {
-	background: url(https://pub-55b43e9b8d624769bc634e7f87252764.r2.dev/fable2mod.com/forums/unb_lib/designs/modern/img/shade_bl13.png);
+	background: url(https://assets.fable2mod.com/fable2mod.com/forums/unb_lib/designs/modern/img/shade_bl13.png);
 	padding: 0px 5px 3px 5px;
 }
 
@@ -309,14 +309,14 @@ img.smilie
 .abbc .quote .quote .quote
 {
 	border: none;
-	background: url(https://pub-55b43e9b8d624769bc634e7f87252764.r2.dev/fable2mod.com/forums/unb_lib/designs/modern/img/shade_bk4.png);
+	background: url(https://assets.fable2mod.com/fable2mod.com/forums/unb_lib/designs/modern/img/shade_bk4.png);
 	color: #404040;
 	margin: 2px 0 4px 0;
 	padding: 0;
 }
 .abbc .quote .quote_inner
 {
-	background: url(https://pub-55b43e9b8d624769bc634e7f87252764.r2.dev/fable2mod.com/forums/unb_lib/designs/modern/img/quote_e90.png) no-repeat 0px 0px;
+	background: url(https://assets.fable2mod.com/fable2mod.com/forums/unb_lib/designs/modern/img/quote_e90.png) no-repeat 0px 0px;
 	padding: 7px 5px 5px 20px;
 }
 .abbc .quote .qname
@@ -337,7 +337,7 @@ img.smilie
 .abbc .ecl
 {
 	padding-bottom: 2px;
-	background: url(https://pub-55b43e9b8d624769bc634e7f87252764.r2.dev/fable2mod.com/forums/unb_lib/designs/modern/img/spelling.png) bottom repeat-x;
+	background: url(https://assets.fable2mod.com/fable2mod.com/forums/unb_lib/designs/modern/img/spelling.png) bottom repeat-x;
 }
 
 .abbc .code
@@ -362,7 +362,7 @@ img.smilie
 }
 .abbc .code .cont.even
 {
-	background: url(https://pub-55b43e9b8d624769bc634e7f87252764.r2.dev/fable2mod.com/forums/unb_lib/designs/modern/img/shade_bk2.png);
+	background: url(https://assets.fable2mod.com/fable2mod.com/forums/unb_lib/designs/modern/img/shade_bk2.png);
 }
 .abbc .code .cont.odd
 {
@@ -386,7 +386,7 @@ img.smilie
 
 .reply_content
 {
-	background: url(https://pub-55b43e9b8d624769bc634e7f87252764.r2.dev/fable2mod.com/forums/unb_lib/designs/modern/img/shade_bk4.png);
+	background: url(https://assets.fable2mod.com/fable2mod.com/forums/unb_lib/designs/modern/img/shade_bk4.png);
 	padding: 3px 3px;
 }
 
@@ -405,7 +405,7 @@ textarea.reply_message
 
 .reply_controls
 {
-	background: url(https://pub-55b43e9b8d624769bc634e7f87252764.r2.dev/fable2mod.com/forums/unb_lib/designs/modern/img/shade_bk4.png);
+	background: url(https://assets.fable2mod.com/fable2mod.com/forums/unb_lib/designs/modern/img/shade_bk4.png);
 	padding: 3px 3px;
 }
 
@@ -445,12 +445,12 @@ textarea.reply_message
 
 .editor_caption
 {
-	background: url(https://pub-55b43e9b8d624769bc634e7f87252764.r2.dev/fable2mod.com/forums/unb_lib/designs/modern/img/shade_bk9.png);
+	background: url(https://assets.fable2mod.com/fable2mod.com/forums/unb_lib/designs/modern/img/shade_bk9.png);
 	padding: 1px 3px;
 }
 .editor_content
 {
-	background: url(https://pub-55b43e9b8d624769bc634e7f87252764.r2.dev/fable2mod.com/forums/unb_lib/designs/modern/img/shade_bk4.png);
+	background: url(https://assets.fable2mod.com/fable2mod.com/forums/unb_lib/designs/modern/img/shade_bk4.png);
 	padding: 3px 3px;
 }
 
@@ -519,7 +519,7 @@ input[type="button"].colourbutton,
 input[type="button"].colourbutton:hover,
 input[type="button"].colourbutton:focus
 {
-	background-image: url(https://pub-55b43e9b8d624769bc634e7f87252764.r2.dev/fable2mod.com/forums/unb_lib/designs/modern/img/button_color_fade.png);
+	background-image: url(https://assets.fable2mod.com/fable2mod.com/forums/unb_lib/designs/modern/img/button_color_fade.png);
 	background-repeat: repeat-x;
 }
 
@@ -528,7 +528,7 @@ a.altchar
 	font-size: 1.3em;
 	line-height: 140%;
 	padding: 1px 2px 0;
-	background: url(https://pub-55b43e9b8d624769bc634e7f87252764.r2.dev/fable2mod.com/forums/unb_lib/designs/modern/img/shade_bk6.png);
+	background: url(https://assets.fable2mod.com/fable2mod.com/forums/unb_lib/designs/modern/img/shade_bk6.png);
 }
 span.altchar
 {

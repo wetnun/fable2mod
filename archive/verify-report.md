@@ -1,6 +1,6 @@
 # verify: fable2mod.com
 
-- generated: 2026-12-23 08:31 UTC
+- generated: 2026-12-23 19:20 UTC
 - manifest records: 248  (200: 245, errors: 0)
 - non-200 statuses seen: [404]
 - emitted pages: 80  kept assets: 8  query snapshots resolved: 17
